@@ -112,7 +112,7 @@ export default function ThankYouPage() {
         id="gads-conversion"
         strategy="afterInteractive"
         dangerouslySetInnerHTML={{
-          __html: `gtag('event','conversion',{'send_to':'AW-11144813402/d5UTCIrQ9ZcYENq2ocIp'});`,
+          __html: `window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};window.gtag('event','conversion',{'send_to':'AW-11144813402/d5UTCIrQ9ZcYENq2ocIp'});`,
         }}
       />
       <Footer />
