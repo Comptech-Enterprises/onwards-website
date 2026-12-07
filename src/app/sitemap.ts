@@ -38,6 +38,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   addUrl("/enterprise", "monthly", 0.8);
   addUrl("/team", "monthly", 0.7);
   addUrl("/blog", "daily", 0.9);
+  addUrl("/privacy-policy", "yearly", 0.3);
+  addUrl("/terms-of-service", "yearly", 0.3);
 
   // 2. City Hub Pages
   const cities = [delhiCity, gurgaonCity, noidaCity];
