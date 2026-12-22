@@ -1,0 +1,1055 @@
+{
+ "meta": {
+  "title": "Coworking Space in Delhi | Onward Workspaces",
+  "description": "Explore coworking space in Delhi, private cabins and managed offices with Onward Workspaces. Compare locations, request pricing and book a site visit.",
+  "ogTitle": "Coworking Space in Delhi | Onward Workspaces",
+  "ogDescription": "Explore flexible coworking and managed office space in Delhi. Find the right location for your team, request a quote and schedule a site visit.",
+  "ogUrl": "https://onwardworkspaces.com",
+  "canonical": "https://onwardworkspaces.com"
+ },
+ "jsonLd": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.onwardworkspaces.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Locations",
+      "item": "https://www.onwardworkspaces.com/locations"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Delhi",
+      "item": "https://www.onwardworkspaces.com/delhi"
+     }
+    ]
+   },
+   {
+    "@type": "ItemList",
+    "name": "Onward Workspaces micro-markets in Delhi",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Okhla Phase 2",
+      "url": "https://www.onwardworkspaces.com/delhi/okhla-phase-2"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Okhla Phase 3",
+      "url": "https://www.onwardworkspaces.com/delhi/okhla-phase-3"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mohan Cooperative",
+      "url": "https://www.onwardworkspaces.com/delhi/mohan-cooperative"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Connaught Place",
+      "url": "https://www.onwardworkspaces.com/delhi/connaught-place"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Janakpuri",
+      "url": "https://www.onwardworkspaces.com/delhi/janakpuri"
+     }
+    ]
+   },
+   {
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I find coworking space in Delhi with Onward Workspaces?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Explore Onward Workspaces in Okhla Phase 2, Okhla Phase 3, Mohan Cooperative, Connaught Place and Janakpuri. Compare locations based on team size, commute and workspace requirements."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What types of office space in Delhi does Onward Workspaces offer?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Choose from private cabins, dedicated desks and fully managed offices. Meeting rooms, day passes and virtual offices are also available at selected centres."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is the difference between a coworking space and a managed office?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Coworking offers shared workspace facilities with options such as dedicated desks and private cabins. A managed office is customised for your business, with fit-out and daily operations handled by the workspace provider."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much does coworking space in Delhi cost?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pricing varies by location, workspace type, team size and availability. Contact Onward Workspaces for a location-specific quote and confirmation of applicable taxes and what is included."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can enterprises customise their office space in Delhi?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Onward Workspaces offers managed office solutions tailored to business requirements. Share your headcount, preferred location, layout and timeline to explore suitable options."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I book meeting rooms or day passes at Delhi centres?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Meeting rooms with AV and Wi-Fi and day passes are available subject to centre facilities and availability. Contact our team for booking details."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How can I book a site visit for an office space in Delhi?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Submit an enquiry with your team size and preferred area, or call 99106 68152. The Onward Workspaces team will help shortlist centres and schedule a visit."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "h1": {
+  "before": "Coworking Space",
+  "mid": " in ",
+  "em": "Delhi"
+ },
+ "breadcrumbCity": "Delhi",
+ "lede": "Explore private cabins, dedicated desks and managed office space in Delhi, designed for growing businesses and enterprise teams.",
+ "trustLabel": "Enterprise workspaces across Delhi NCR",
+ "trustLogos": [
+  "Accenture",
+  "Lenskart",
+  "DP World",
+  "Thermax",
+  "Nuvama",
+  "Sage"
+ ],
+ "heroAreas": [
+  "Okhla Phase 2",
+  "Okhla Phase 3",
+  "Mohan Cooperative",
+  "Connaught Place",
+  "Janakpuri",
+  "Others"
+ ],
+ "tourAreas": [
+  "Not sure yet",
+  "Okhla Phase 2",
+  "Okhla Phase 3",
+  "Mohan Cooperative",
+  "Connaught Place",
+  "Janakpuri"
+ ],
+ "drawerAreas": [
+  "Not sure yet",
+  "Okhla Phase 2",
+  "Okhla Phase 3",
+  "Mohan Cooperative",
+  "Connaught Place",
+  "Janakpuri"
+ ],
+ "teamSizes": [
+  "1 to 5",
+  "6 to 20",
+  "21 to 50",
+  "50+"
+ ],
+ "timelines": [
+  "Not sure yet",
+  "Within 1 month",
+  "1 to 3 months",
+  "3+ months"
+ ],
+ "markets": {
+  "kicker": "Locations in Delhi",
+  "h2": "Explore Office Space in Delhi",
+  "intro": "Compare locations and select a price on the map to explore centres and addresses.",
+  "fine": "Starting prices are indicative and subject to availability. Managed office pricing is customised to your business requirements.",
+  "mapLabel": "Map of Onward centres in Delhi",
+  "svgLabel": "Map of Delhi",
+  "mapNote": "Explore Our Delhi Locations",
+  "mapAll": "All Delhi",
+  "metro": true,
+  "mapCap": "Select a price on the map to explore workspace locations and centre addresses."
+ },
+ "cards": [
+  {
+   "id": "okhla-phase-2",
+   "key": "okhla-phase-2",
+   "href": "/delhi/okhla-phase-2",
+   "name": "Okhla Phase 2",
+   "meta": "2 centres · Coworking and managed offices",
+   "priceLabel": "Starts from",
+   "priceValue": "₹8,000",
+   "priceUnit": "/ month",
+   "points": [
+    "Dedicated entrance for managed offices",
+    "Close to Govindpuri Metro"
+   ],
+   "imgAlt": "Coworking and managed office space in Okhla Phase 2, Delhi",
+   "imgW": 1080,
+   "imgH": 608,
+   "connectArea": "Okhla Phase 2",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/centres-in-delhi/okhla-phasee-2.webp"
+  },
+  {
+   "id": "okhla-phase-3",
+   "key": "okhla-phase-3",
+   "href": "/delhi/okhla-phase-3",
+   "name": "Okhla Phase 3",
+   "meta": "3 centres · Coworking and managed offices",
+   "priceLabel": "Starts from",
+   "priceValue": "₹12,000",
+   "priceUnit": "/ month",
+   "points": [
+    "Coworking and managed offices",
+    "Scalable workspaces for enterprise teams"
+   ],
+   "imgAlt": "Reception at Onward Workspaces in Okhla Phase 3, Delhi",
+   "imgW": 1080,
+   "imgH": 608,
+   "connectArea": "Okhla Phase 3",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/centres-in-delhi/okhla-phase-3.webp"
+  },
+  {
+   "id": "mohan-cooperative",
+   "key": "mohan-cooperative",
+   "href": "/delhi/mohan-cooperative",
+   "name": "Mohan Cooperative",
+   "meta": "1 centre · Coworking Space",
+   "priceLabel": "Starts from",
+   "priceValue": "₹7,000",
+   "priceUnit": "/ month",
+   "points": [
+    "Private cabins and dedicated desks",
+    "Close to Mohan Estate Metro"
+   ],
+   "imgAlt": "Meeting room at Onward Workspaces in Mohan Cooperative, Delhi",
+   "imgW": 1100,
+   "imgH": 619,
+   "connectArea": "Mohan Cooperative",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/centres-in-delhi/mohan-cooperative.webp"
+  },
+  {
+   "id": "connaught-place",
+   "key": "connaught-place",
+   "href": "/delhi/connaught-place",
+   "name": "Connaught Place",
+   "meta": "2 centres · Coworking and managed offices",
+   "priceLabel": "Starts from",
+   "priceValue": "₹39,000",
+   "priceUnit": "/ month",
+   "points": [
+    "Prime central business district location",
+    "Private cabins and managed offices"
+   ],
+   "imgAlt": "Lounge at Onward Workspaces in Connaught Place, Delhi",
+   "imgW": 1100,
+   "imgH": 910,
+   "connectArea": "Connaught Place",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/centres-in-delhi/connaught-place.webp"
+  },
+  {
+   "id": "janakpuri",
+   "key": "janakpuri",
+   "href": "/delhi/janakpuri",
+   "name": "Janakpuri",
+   "meta": "1 centre · Coworking Space",
+   "priceLabel": "Starts from",
+   "priceValue": "₹12,000",
+   "priceUnit": "/ month",
+   "points": [
+    "Strategic West Delhi business location",
+    "Workspace options for growing teams"
+   ],
+   "imgAlt": "Office workspace at Onward Workspaces in Janakpuri, Delhi",
+   "imgW": 1000,
+   "imgH": 699,
+   "connectArea": "Janakpuri",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/centres-in-delhi/janakpuri.webp"
+  }
+ ],
+ "solutions": {
+  "kicker": "Workspace Solutions",
+  "h2": "Flexible Workspace Solutions in Delhi",
+  "intro": "Choose from private cabins, dedicated desks, managed offices and flexible workspace services for your business.",
+  "items": [
+   {
+    "href": "/offices/meeting-rooms-in-delhi/day-passes-in-delhi",
+    "title": "Day Passes",
+    "desc": "Access a workspace for a day without a long-term commitment.",
+    "more": "View Day Passes in Delhi →",
+    "offer": "Day passes",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/custom-built.webp"
+   },
+   {
+    "href": "/offices/meeting-rooms-in-delhi/day-passes-in-delhi",
+    "title": "Meeting Rooms",
+    "desc": "Book meeting rooms with AV and Wi-Fi for business discussions.",
+    "more": "View Meeting Rooms in Delhi →",
+    "offer": "Meeting rooms",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/on-demand.webp"
+   },
+   {
+    "href": "/offices/virtual-office-in-delhi",
+    "title": "Virtual Offices",
+    "desc": "Explore a Delhi business address and mail handling without a physical desk.",
+    "more": "View Virtual Offices in Delhi →",
+    "offer": "Virtual offices",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/virtual-office.webp"
+   },
+   {
+    "href": "/offices/private-cabins-in-delhi",
+    "title": "Private Cabins",
+    "desc": "Move into lockable private cabins designed for teams of 2 to 30.",
+    "more": "View Private Cabins in Delhi →",
+    "offer": "Private cabins",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/private-cabins.webp"
+   },
+   {
+    "href": "/offices/private-suites-in-delhi",
+    "title": "Dedicated Desks",
+    "desc": "Get a dedicated workstation within a professional shared office.",
+    "more": "View Dedicated Desks in Delhi →",
+    "offer": "Dedicated desks",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/private-suites.webp"
+   },
+   {
+    "href": "/offices/managed-office-space-in-delhi",
+    "title": "Managed Offices",
+    "desc": "Customise a fully managed office around your teams and operations.",
+    "more": "View Managed Offices in Delhi →",
+    "offer": "Managed offices",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/managed-space.webp"
+   }
+  ],
+  "other": {
+   "tag": "Other",
+   "title": "Need a Custom Workspace?",
+   "desc": "Looking for event space, training rooms or a custom office layout? Share your requirements and we will help shortlist a suitable centre.",
+   "offer": "Other requirement",
+   "button": "Share Your Requirements"
+  }
+ },
+ "tour": {
+  "kicker": "Connect with Us",
+  "h2": "Find the Right Office Space in Delhi",
+  "intro": "Share your team size, preferred location and move-in timeline. Our team will shortlist suitable workspaces and arrange a site visit.",
+  "contacts": [
+   {
+    "label": "Call",
+    "href": "tel:9910668152",
+    "value": "99106 68152"
+   },
+   {
+    "label": "Email",
+    "href": "mailto:info@onwardworkspaces.com",
+    "value": "info@onwardworkspaces.com"
+   },
+   {
+    "label": "Head Office",
+    "href": "",
+    "value": "Ground Floor, E-44/3, Okhla Industrial Area Phase II, New Delhi 110020"
+   }
+  ],
+  "formTitle": "Tell Us Your Requirements",
+  "formSub": "Our team will get in touch with you.",
+  "submit": "Connect with Us"
+ },
+ "reviews": {
+  "kicker": "Client Reviews",
+  "h2": "What Our Clients Say",
+  "rating": "4.6",
+  "ratingNote": "Google rating [confirm] · [ADD] reviews",
+  "quotes": [
+   {
+    "text": "[ADD: real review text, from a managed office client]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "Managed office · Okhla Phase 2 · Source: Google"
+   },
+   {
+    "text": "[ADD: real review text, from a coworking member]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "Coworking · [Centre] · Source: Google"
+   },
+   {
+    "text": "[ADD: real review text, from a Connaught Place or Janakpuri client]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "[Format] · [Centre] · Source: Google"
+   }
+  ]
+ },
+ "faq": {
+  "kicker": "FAQs",
+  "h2": "Frequently Asked Questions",
+  "items": [
+   {
+    "q": "Where can I find coworking space in Delhi with Onward Workspaces?",
+    "a": "Explore Onward Workspaces in Okhla Phase 2, Okhla Phase 3, Mohan Cooperative, Connaught Place and Janakpuri. Compare locations based on team size, commute and workspace requirements."
+   },
+   {
+    "q": "What types of office space in Delhi does Onward Workspaces offer?",
+    "a": "Choose from private cabins, dedicated desks and fully managed offices. Meeting rooms, day passes and virtual offices are also available at selected centres."
+   },
+   {
+    "q": "What is the difference between a coworking space and a managed office?",
+    "a": "Coworking offers shared workspace facilities with options such as dedicated desks and private cabins. A managed office is customised for your business, with fit-out and daily operations handled by the workspace provider."
+   },
+   {
+    "q": "How much does coworking space in Delhi cost?",
+    "a": "Pricing varies by location, workspace type, team size and availability. Contact Onward Workspaces for a location-specific quote and confirmation of applicable taxes and what is included."
+   },
+   {
+    "q": "Can enterprises customise their office space in Delhi?",
+    "a": "Yes. Onward Workspaces offers managed office solutions tailored to business requirements. Share your headcount, preferred location, layout and timeline to explore suitable options."
+   },
+   {
+    "q": "Can I book meeting rooms or day passes at Delhi centres?",
+    "a": "Yes. Meeting rooms with AV and Wi-Fi and day passes are available subject to centre facilities and availability. Contact our team for booking details."
+   },
+   {
+    "q": "How can I book a site visit for an office space in Delhi?",
+    "a": "Submit an enquiry with your team size and preferred area, or call 99106 68152. The Onward Workspaces team will help shortlist centres and schedule a visit."
+   }
+  ]
+ },
+ "mapConsts": {
+  "KX": 5868.0,
+  "KY": 6654.0,
+  "LON0": 76.8,
+  "LAT0": 28.9,
+  "KM": 60.0
+ },
+ "LOC": {
+  "okhla-phase-2": {
+   "n": "Okhla Phase 2",
+   "ll": [
+    28.534,
+    77.274
+   ],
+   "pl": "Starts from",
+   "pv": "₹8,000",
+   "pu": "/ month",
+   "side": "l",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/map-pop-ups-micro-markets-in-delhi/okhla-phase-3-1.webp",
+   "centres": [
+    [
+     "Okhla Phase 2 Coworking",
+     "Coworking · 550+ seats",
+     "/delhi/okhla-phase-2/onward-workspaces-44",
+     "Ground Floor, E-44/3, Okhla Industrial Area Phase II, New Delhi 110020"
+    ],
+    [
+     "Okhla Phase 2 Custom-Built Office",
+     "Custom-built · 130+ seats",
+     "/delhi/okhla-phase-2/onward-workspaces-40",
+     "Okhla Industrial Area Phase II, New Delhi"
+    ]
+   ]
+  },
+  "okhla-phase-3": {
+   "n": "Okhla Phase 3",
+   "ll": [
+    28.553,
+    77.269
+   ],
+   "pl": "Starts from",
+   "pv": "₹12,000",
+   "pu": "/ month",
+   "side": "l",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/map-pop-ups-micro-markets-in-delhi/okhla-phase-3.webp",
+   "centres": [
+    [
+     "Okhla Phase 3 Coworking",
+     "Coworking · 870+ seats",
+     "/delhi/okhla-phase-3/onward-workspaces-20",
+     "Okhla Industrial Area Phase III, New Delhi"
+    ],
+    [
+     "Okhla Phase 3 Custom-Built, Centre 1",
+     "Custom-built · 300+ seats",
+     "/delhi/okhla-phase-3/onward-workspaces-41",
+     "Okhla Industrial Area Phase III, New Delhi"
+    ],
+    [
+     "Okhla Phase 3 Custom-Built, Centre 2",
+     "Custom-built · 200+ seats",
+     "/delhi/okhla-phase-3/onward-workspaces-151",
+     "Okhla Industrial Area Phase III, New Delhi"
+    ]
+   ]
+  },
+  "mohan-cooperative": {
+   "n": "Mohan Cooperative",
+   "ll": [
+    28.5195,
+    77.303
+   ],
+   "pl": "Starts from",
+   "pv": "₹7,000",
+   "pu": "/ month",
+   "side": "l",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/map-pop-ups-micro-markets-in-delhi/mohan-cooperative.webp",
+   "centres": [
+    [
+     "Mohan Cooperative Coworking",
+     "Coworking",
+     "/delhi/mohan-cooperative",
+     "Mohan Cooperative Industrial Estate, Mathura Road, New Delhi"
+    ]
+   ]
+  },
+  "connaught-place": {
+   "n": "Connaught Place",
+   "ll": [
+    28.631,
+    77.217
+   ],
+   "pl": "Starts from",
+   "pv": "₹39,000",
+   "pu": "/ month",
+   "side": "",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/map-pop-ups-micro-markets-in-delhi/connaught-place.webp",
+   "centres": [
+    [
+     "Connaught Place Coworking, ECE House",
+     "Coworking · 250+ seats",
+     "/delhi/connaught-place/onward-workspaces-ece-house",
+     "ECE House, KG Marg, Connaught Place, New Delhi"
+    ],
+    [
+     "Connaught Place Custom-Built Office, L Block",
+     "Custom-built · 240+ seats",
+     "/delhi/connaught-place/onward-workspaces-l-block",
+     "L Block, Connaught Place, New Delhi"
+    ]
+   ]
+  },
+  "janakpuri": {
+   "n": "Janakpuri",
+   "ll": [
+    28.625,
+    77.085
+   ],
+   "pl": "Starts from",
+   "pv": "₹12,000",
+   "pu": "/ month",
+   "side": "b",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/map-pop-ups-micro-markets-in-delhi/janakpuri.webp",
+   "centres": [
+    [
+     "Janakpuri Coworking",
+     "Coworking · 600+ seats",
+     "/delhi/janakpuri/onward-workspaces-janakpuri",
+     "District Centre, Janakpuri, West Delhi, New Delhi"
+    ]
+   ]
+  }
+ },
+ "AREAS": [
+  [
+   "Lodhi Garden",
+   28.5933,
+   77.2197,
+   2
+  ],
+  [
+   "India Gate",
+   28.6129,
+   77.2295,
+   2
+  ],
+  [
+   "Kalkaji",
+   28.543,
+   77.26,
+   3
+  ],
+  [
+   "Govindpuri",
+   28.539,
+   77.265,
+   3
+  ],
+  [
+   "Okhla Industrial Area",
+   28.545,
+   77.27,
+   3
+  ],
+  [
+   "Jasola",
+   28.54,
+   77.287,
+   3
+  ],
+  [
+   "Sarita Vihar",
+   28.531,
+   77.295,
+   3
+  ],
+  [
+   "Defence Colony",
+   28.574,
+   77.233,
+   2
+  ],
+  [
+   "Jamia Nagar",
+   28.562,
+   77.285,
+   3
+  ],
+  [
+   "Uttam Nagar",
+   28.621,
+   77.055,
+   2
+  ],
+  [
+   "Paharganj",
+   28.643,
+   77.213,
+   2
+  ],
+  [
+   "Chanakyapuri",
+   28.596,
+   77.185,
+   2
+  ],
+  [
+   "Noida Sector 18",
+   28.57,
+   77.326,
+   2
+  ]
+ ],
+ "CITIES": [
+  [
+   "Noida",
+   28.5355,
+   77.391
+  ],
+  [
+   "Gurugram",
+   28.4595,
+   77.0266
+  ],
+  [
+   "Faridabad",
+   28.4089,
+   77.3178
+  ],
+  [
+   "Ghaziabad",
+   28.6692,
+   77.4538
+  ],
+  [
+   "Dwarka",
+   28.5921,
+   77.046
+  ],
+  [
+   "Rohini",
+   28.7495,
+   77.0565
+  ]
+ ],
+ "METRO": {
+  "violet": {
+   "c": "#8E44AD",
+   "s": [
+    [
+     "Central Secretariat",
+     28.6144,
+     77.212,
+     1
+    ],
+    [
+     "Khan Market",
+     28.6002,
+     77.2269
+    ],
+    [
+     "JLN Stadium",
+     28.5902,
+     77.2335
+    ],
+    [
+     "Jangpura",
+     28.5836,
+     77.2402
+    ],
+    [
+     "Lajpat Nagar",
+     28.5703,
+     77.2433,
+     1
+    ],
+    [
+     "Moolchand",
+     28.5645,
+     77.2353
+    ],
+    [
+     "Kailash Colony",
+     28.5551,
+     77.2424
+    ],
+    [
+     "Nehru Place",
+     28.5491,
+     77.2518,
+     1
+    ],
+    [
+     "Kalkaji Mandir",
+     28.5497,
+     77.2586,
+     1
+    ],
+    [
+     "Govindpuri",
+     28.5446,
+     77.2645,
+     1
+    ],
+    [
+     "Harkesh Nagar Okhla",
+     28.5368,
+     77.274
+    ],
+    [
+     "Jasola Apollo",
+     28.5385,
+     77.2844
+    ],
+    [
+     "Sarita Vihar",
+     28.5287,
+     77.2895
+    ],
+    [
+     "Mohan Estate",
+     28.5199,
+     77.2986,
+     1
+    ],
+    [
+     "Tughlakabad",
+     28.5086,
+     77.304
+    ],
+    [
+     "Badarpur Border",
+     28.4904,
+     77.3033
+    ]
+   ]
+  },
+  "blue": {
+   "c": "#1E73BE",
+   "s": [
+    [
+     "Janakpuri West",
+     28.6293,
+     77.0779,
+     1
+    ],
+    [
+     "Janakpuri East",
+     28.6331,
+     77.0903
+    ],
+    [
+     "Tilak Nagar",
+     28.6366,
+     77.0966
+    ],
+    [
+     "Subhash Nagar",
+     28.6415,
+     77.1048
+    ],
+    [
+     "Tagore Garden",
+     28.6444,
+     77.1115
+    ],
+    [
+     "Rajouri Garden",
+     28.6493,
+     77.1226,
+     1
+    ],
+    [
+     "Ramesh Nagar",
+     28.6525,
+     77.1318
+    ],
+    [
+     "Moti Nagar",
+     28.6577,
+     77.1425
+    ],
+    [
+     "Kirti Nagar",
+     28.6556,
+     77.1518
+    ],
+    [
+     "Shadipur",
+     28.6516,
+     77.1581
+    ],
+    [
+     "Patel Nagar",
+     28.6451,
+     77.167
+    ],
+    [
+     "Rajendra Place",
+     28.6425,
+     77.1778
+    ],
+    [
+     "Karol Bagh",
+     28.6444,
+     77.1881,
+     1
+    ],
+    [
+     "Jhandewalan",
+     28.6444,
+     77.2
+    ],
+    [
+     "RK Ashram Marg",
+     28.6396,
+     77.2074
+    ],
+    [
+     "Rajiv Chowk",
+     28.6328,
+     77.2197,
+     1
+    ],
+    [
+     "Barakhamba Road",
+     28.6296,
+     77.225
+    ],
+    [
+     "Mandi House",
+     28.6258,
+     77.2342
+    ],
+    [
+     "Supreme Court",
+     28.6221,
+     77.2433
+    ],
+    [
+     "Indraprastha",
+     28.6209,
+     77.2492
+    ],
+    [
+     "Yamuna Bank",
+     28.6233,
+     77.2679,
+     1
+    ]
+   ]
+  },
+  "yellow": {
+   "c": "#E0A800",
+   "s": [
+    [
+     "Rajiv Chowk",
+     28.6328,
+     77.2197
+    ],
+    [
+     "Patel Chowk",
+     28.6226,
+     77.2137
+    ],
+    [
+     "Central Secretariat",
+     28.6144,
+     77.212
+    ],
+    [
+     "Udyog Bhawan",
+     28.6112,
+     77.2122
+    ],
+    [
+     "Lok Kalyan Marg",
+     28.5972,
+     77.2101
+    ],
+    [
+     "Jor Bagh",
+     28.5871,
+     77.2133
+    ],
+    [
+     "Dilli Haat INA",
+     28.575,
+     77.2097
+    ],
+    [
+     "AIIMS",
+     28.5659,
+     77.2072
+    ],
+    [
+     "Green Park",
+     28.5588,
+     77.206
+    ],
+    [
+     "Hauz Khas",
+     28.5432,
+     77.2067,
+     1
+    ],
+    [
+     "Malviya Nagar",
+     28.5282,
+     77.2057
+    ],
+    [
+     "Saket",
+     28.5206,
+     77.2019,
+     1
+    ],
+    [
+     "Qutab Minar",
+     28.5128,
+     77.1855
+    ]
+   ]
+  },
+  "magenta": {
+   "c": "#D6247D",
+   "s": [
+    [
+     "Hauz Khas",
+     28.5432,
+     77.2067
+    ],
+    [
+     "Panchsheel Park",
+     28.5407,
+     77.215
+    ],
+    [
+     "Chirag Delhi",
+     28.5384,
+     77.2232
+    ],
+    [
+     "Greater Kailash",
+     28.5426,
+     77.2345
+    ],
+    [
+     "Nehru Enclave",
+     28.5468,
+     77.2459
+    ],
+    [
+     "Kalkaji Mandir",
+     28.5497,
+     77.2586
+    ],
+    [
+     "Okhla NSIC",
+     28.5545,
+     77.265,
+     1
+    ],
+    [
+     "Sukhdev Vihar",
+     28.5543,
+     77.2745
+    ],
+    [
+     "Jamia Millia Islamia",
+     28.5568,
+     77.2815,
+     1
+    ],
+    [
+     "Okhla Vihar",
+     28.5612,
+     77.2917
+    ],
+    [
+     "Shaheen Bagh",
+     28.5643,
+     77.2999
+    ],
+    [
+     "Kalindi Kunj",
+     28.5694,
+     77.3112
+    ],
+    [
+     "Okhla Bird Sanctuary",
+     28.5683,
+     77.3224
+    ],
+    [
+     "Botanical Garden",
+     28.564,
+     77.3345,
+     1
+    ]
+   ]
+  }
+ },
+ "svgInner": "\n              <rect x=\"-99999\" y=\"-99999\" width=\"199998\" height=\"199998\" fill=\"#F1F0EC\"/>\n              <ellipse cx=\"2463\" cy=\"2041\" rx=\"54\" ry=\"42\" transform=\"rotate(0 2463 2041)\" fill=\"#CFE8C8\"/><ellipse cx=\"2952\" cy=\"2316\" rx=\"84\" ry=\"42\" transform=\"rotate(-30 2952 2316)\" fill=\"#CFE8C8\"/><ellipse cx=\"2347\" cy=\"2575\" rx=\"78\" ry=\"54\" transform=\"rotate(0 2347 2575)\" fill=\"#CFE8C8\"/><ellipse cx=\"2200\" cy=\"1896\" rx=\"48\" ry=\"192\" transform=\"rotate(25 2200 1896)\" fill=\"#CFE8C8\"/><ellipse cx=\"2142\" cy=\"2329\" rx=\"132\" ry=\"60\" transform=\"rotate(20 2142 2329)\" fill=\"#CFE8C8\"/><ellipse cx=\"2629\" cy=\"1910\" rx=\"60\" ry=\"30\" transform=\"rotate(0 2629 1910)\" fill=\"#CFE8C8\"/><ellipse cx=\"2629\" cy=\"2375\" rx=\"33\" ry=\"24\" transform=\"rotate(0 2629 2375)\" fill=\"#CFE8C8\"/>\n              <path d=\"M2360 -283L2404 -234L2446 -158L2469 -96L2464 -40L2424 18L2360 153L2445 375L2385 520L2338 578L2321 620L2323 704L2334 726L2361 732L2424 728L2444 743L2446 781L2440 825L2444 860L2434 864L2444 1001L2460 1032L2513 1073L2524 1112L2517 1191L2487 1326L2483 1371M2483 1371L2483 1371M2483 1371L2523 1454L2608 1595L2641 1682L2659 1928L2694 2045L2875 2137L2953 2243L3095 2530L3141 2609L3189 2673L3244 2716L3305 2731L3386 2767L3395 2845L3380 2923L3387 2958L3432 2944L3535 2879L3566 2867L3611 2894L3621 2929L3623 2968L3665 3048L3669 3090L3686 3123L3748 3136L3853 3097L3907 3098L3930 3161L3921 3349L3965 3384L4090 3371L3943 3723L3910 3891\" fill=\"none\" stroke=\"#A8D5F0\" stroke-width=\"13\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M1839 -71L1960 314L2057 670L2178 1027L2347 1576M2347 1576L3025 1466L3243 1494L3630 1576M3872 1631L4138 1549L4501 1466M3630 1576L3775 1631L3872 1631M2347 1576L2372 1713M-387 616L-218 808L-49 972L24 1027L339 1082L435 1137L726 1357L1089 1466L1525 1549L1912 1658L2178 1713L2372 1713M1331 2921L1428 2811L1525 2729L1912 2262L2226 1878L2372 1713M4647 2399L4453 2290L3945 1713L3872 1631M363 3881L653 3579L1234 3031L1331 2921M2372 1713L2589 2015L2735 2262L3001 2756L3049 2893L3098 3113L3122 3470L3073 3772\" fill=\"none\" stroke=\"#E4B94F\" stroke-width=\"7\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M1839 -71L1960 314L2057 670L2178 1027L2347 1576M2347 1576L3025 1466L3243 1494L3630 1576M3872 1631L4138 1549L4501 1466M3630 1576L3775 1631L3872 1631M2347 1576L2372 1713M-387 616L-218 808L-49 972L24 1027L339 1082L435 1137L726 1357L1089 1466L1525 1549L1912 1658L2178 1713L2372 1713M1331 2921L1428 2811L1525 2729L1912 2262L2226 1878L2372 1713M4647 2399L4453 2290L3945 1713L3872 1631M363 3881L653 3579L1234 3031L1331 2921M2372 1713L2589 2015L2735 2262L3001 2756L3049 2893L3098 3113L3122 3470L3073 3772\" fill=\"none\" stroke=\"#FDE293\" stroke-width=\"4.5\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M3115 1785L3171 1839L3176 1961L3149 1985L3089 2007L3012 2021L2994 2058L2931 2125L2928 2187L3032 2323L3052 2378L3128 2445L3146 2499L3213 2525L3201 2574L3147 2633L3091 2729L3030 2752L3031 2764L3016 2771L2973 2733L2936 2731L2937 2701L2874 2685L2792 2709L2774 2721L2770 2749L2679 2769L2599 2811L2547 2859L2541 2942L2550 2964L2583 2968L2642 3024L2640 3121L2660 3120L2638 3167L2500 3242L2451 3249L2452 3258L2361 3275L2316 3269L2290 3283L2244 3265L2196 3299L2142 3228L2148 3156L2130 3136L2040 3079L2003 3083L1929 3042L1892 3036L1889 2938L1823 2854L1837 2853L1882 2690L1747 2630L1737 2614L1753 2585L1732 2572L1598 2527L1569 2581L1511 2576L1444 2551L1457 2524L1420 2490L1364 2455L1316 2442L1253 2392L1219 2390L1202 2401L1181 2453L1273 2518L1235 2564L1155 2531L1121 2572L1047 2521L899 2630L840 2632L787 2595L749 2591L709 2616L684 2591L633 2573L603 2602L577 2602L542 2656L502 2653L473 2623L512 2527L453 2497L425 2456L427 2441L396 2422L379 2372L265 2327L228 2177L231 2112L271 2098L378 2092L420 1979L459 1934L508 1792L545 1786L625 1839L670 1782L700 1787L793 1874L835 1817L848 1776L807 1752L733 1666L792 1548L910 1530L927 1429L986 1336L888 1264L869 1246L937 1134L936 1105L915 1077L931 1045L848 973L859 942L914 882L876 820L887 756L904 732L860 682L834 677L874 560L887 545L949 566L967 533L961 514L973 481L1016 487L1031 515L1058 523L1121 411L1222 395L1311 405L1409 454L1425 432L1419 416L1438 397L1443 349L1516 213L1532 194L1580 219L1592 208L1611 218L1638 188L1631 151L1659 110L1688 128L1689 170L1741 194L1818 200L1886 279L1903 281L1909 264L1949 244L1994 251L2027 312L2005 358L2008 403L2035 413L2099 420L2094 406L2148 337L2183 333L2189 284L2200 276L2388 271L2389 286L2416 281L2433 377L2486 473L2488 501L2459 555L2457 608L2440 616L2414 598L2348 582L2329 677L2406 713L2454 762L2514 755L2538 768L2491 808L2501 866L2575 935L2633 962L2682 957L2692 1005L2670 1039L2674 1069L2705 1103L2781 1088L2819 1111L2855 1166L2882 1183L2859 1250L2877 1284L2917 1299L2926 1265L2970 1237L3011 1245L3022 1230L3062 1248L3069 1240L3115 1245L3083 1273L3086 1312L3072 1340L3111 1397L3128 1453L3097 1483L3073 1481L3054 1653L3029 1720L3087 1775L3115 1785Z\" fill=\"none\" stroke=\"#5F6368\" stroke-width=\"1.6\" stroke-dasharray=\"1.5 4\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\" stroke-linejoin=\"round\"/>\n            ",
+ "heroImage": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/delhi/top-section-hero-image-managed-office-space-in-delhi.webp",
+ "slug": "delhi"
+}

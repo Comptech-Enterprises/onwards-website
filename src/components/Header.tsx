@@ -108,7 +108,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 animate-[slideDown_0.6s_cubic-bezier(0.22,1,0.36,1)_both] ${
         scrolled || locationsOpen || solutionsOpen
-          ? "bg-black/25 backdrop-blur-md border-b border-white/10 shadow-sm"
+          ? "bg-[#14151a]/95 backdrop-blur-md border-b border-white/10 shadow-md"
           : "bg-transparent border-b border-transparent"
       }`}
     >

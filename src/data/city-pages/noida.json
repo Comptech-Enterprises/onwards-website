@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "title": "Coworking Space in Noida | Onward Workspaces",
+  "description": "Explore coworking space in Noida with Onward Workspaces. Compare flexible workspaces and custom-built offices across three sectors. Book a site visit.",
+  "ogTitle": "Coworking Space in Noida | Onward Workspaces",
+  "ogDescription": "Find office space in Noida across Sector 4, Sector 126 and Sector 132. Compare flexible coworking and managed office options and request a proposal.",
+  "ogUrl": "https://www.onwardworkspaces.com/noida",
+  "canonical": "https://www.onwardworkspaces.com/noida"
+ },
+ "jsonLd": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.onwardworkspaces.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Locations",
+      "item": "https://www.onwardworkspaces.com/locations"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Noida",
+      "item": "https://www.onwardworkspaces.com/noida"
+     }
+    ]
+   },
+   {
+    "@type": "ItemList",
+    "name": "Onward Workspaces micro-markets in Noida",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sector 4",
+      "url": "https://www.onwardworkspaces.com/noida/sector-4"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sector 126",
+      "url": "https://www.onwardworkspaces.com/noida/sector-126"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sector 132",
+      "url": "https://www.onwardworkspaces.com/noida/sector-132"
+     }
+    ]
+   },
+   {
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I find coworking space in Noida with Onward Workspaces?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Our Sector 126 centre offers coworking space in Noida. You can also explore custom-built managed offices in Sector 4 and Sector 132. Compare these locations based on commute, team size and office requirements."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What types of office space in Noida can I explore?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Explore flexible coworking and private workspace configurations in Sector 126, or custom-built managed offices in Sector 4 and Sector 132. Request a proposal to confirm the formats and amenities available for your team."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is the difference between coworking and a managed office?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Coworking provides flexible seating in a shared professional environment. Managed offices offer a dedicated workspace tailored to your organisation, including layout, fit-out and ongoing workspace operations."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much does office space for rent in Noida cost?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Coworking in Sector 126 starts at ₹8,500 per seat, subject to availability. Custom-built offices in Sector 4 and Sector 132 are quoted separately. Request a written quotation confirming billing frequency, taxes and inclusions."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can enterprises customise office space in Noida for large teams?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Our custom-built office centres in Sector 4 and Sector 132 have listed capacities of 900+ and 3,300+ seats respectively. Share your headcount, desired layout and growth plans to evaluate a suitable managed office."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I book meeting rooms and flexible day access in Noida?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Meeting rooms are available at selected Noida centres. Ask our team to confirm day access, booking availability, facilities and any applicable charges at your preferred location."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How can I book a site visit for office space in Noida?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share your team size, preferred Noida sector and move-in timeline through the enquiry form or call 99106 68152. Our team will help shortlist suitable workspaces and arrange a site visit."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "h1": {
+  "before": "Coworking Space",
+  "mid": " in ",
+  "em": "Noida"
+ },
+ "breadcrumbCity": "Noida",
+ "lede": "Discover coworking and managed office space in Noida, from flexible workspaces to custom-built enterprise offices across three key business locations.",
+ "trustLabel": "Enterprise workspaces across Delhi NCR",
+ "trustLogos": [
+  "Accenture",
+  "Lenskart",
+  "DP World",
+  "Thermax",
+  "Nuvama",
+  "Sage"
+ ],
+ "heroAreas": [
+  "Sector 4",
+  "Sector 126",
+  "Sector 132",
+  "Others"
+ ],
+ "tourAreas": [
+  "Not sure yet",
+  "Sector 4",
+  "Sector 126",
+  "Sector 132"
+ ],
+ "drawerAreas": [
+  "Sector 4",
+  "Sector 126",
+  "Sector 132",
+  "Others"
+ ],
+ "teamSizes": [
+  "1 to 5",
+  "6 to 20",
+  "21 to 50",
+  "50+"
+ ],
+ "timelines": [
+  "Not sure yet",
+  "Within 1 month",
+  "1 to 3 months",
+  "3+ months"
+ ],
+ "markets": {
+  "kicker": "Locations in Noida",
+  "h2": "Office Space for Rent in Noida",
+  "intro": "Compare workspaces across three Noida sectors. Select a map pin to explore centre details and addresses.",
+  "fine": "Starting rates are indicative. Confirm billing frequency, applicable taxes and availability. Custom-built offices are quoted to your requirements.",
+  "mapLabel": "Map of Onward centres in Noida",
+  "svgLabel": "Map of Noida",
+  "mapNote": "Explore the Map",
+  "mapAll": "All Noida",
+  "metro": false,
+  "mapCap": "Select a location pin for centre information and addresses. Pin positions are approximate."
+ },
+ "cards": [
+  {
+   "id": "sector-4",
+   "key": "sector-4",
+   "href": "/noida/sector-4",
+   "name": "Sector 4",
+   "meta": "1 centre · Managed Office",
+   "priceLabel": "Pricing",
+   "priceValue": "On Request",
+   "priceUnit": "",
+   "points": [
+    "900+ seats in a custom-built office",
+    "Managed workspace for enterprise teams"
+   ],
+   "imgAlt": "Onward Workspaces Sector 4, Noida",
+   "imgW": 1080,
+   "imgH": 608,
+   "connectArea": "Sector 4",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/centres-in-noida/sector-4.webp"
+  },
+  {
+   "id": "sector-126",
+   "key": "sector-126",
+   "href": "/noida/sector-126",
+   "name": "Sector 126",
+   "meta": "1 centre · Coworking space",
+   "priceLabel": "Starts from",
+   "priceValue": "₹8,500",
+   "priceUnit": "/ seat",
+   "points": [
+    "480+ seats at Ace Studio",
+    "Meeting rooms and parking"
+   ],
+   "imgAlt": "Onward Workspaces Sector 126, Noida",
+   "imgW": 1080,
+   "imgH": 608,
+   "connectArea": "Sector 126",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/centres-in-noida/sector-126.webp"
+  },
+  {
+   "id": "sector-132",
+   "key": "sector-132",
+   "href": "/noida/sector-132",
+   "name": "Sector 132",
+   "meta": "1 centre · Managed Office",
+   "priceLabel": "Pricing",
+   "priceValue": "On Request",
+   "priceUnit": "",
+   "points": [
+    "3,300+ seats at ACE Capitol",
+    "Noida-Greater Noida Expressway access"
+   ],
+   "imgAlt": "Onward Workspaces Sector 132, Noida",
+   "imgW": 1100,
+   "imgH": 619,
+   "connectArea": "Sector 132",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/centres-in-noida/sector-132.webp"
+  }
+ ],
+ "solutions": {
+  "kicker": "Workspace Solutions",
+  "h2": "Flexible Workspace Solutions in Noida",
+  "intro": "Explore flexible workspace formats and custom-built office solutions tailored to your team. Availability varies by centre.",
+  "items": [
+   {
+    "href": "/offices/meeting-rooms-in-delhi/day-passes-in-delhi",
+    "title": "Day Passes",
+    "desc": "Explore flexible day access to a professional workspace.",
+    "more": "View Day Passes in Noida →",
+    "offer": "Day passes",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/custom-built.webp"
+   },
+   {
+    "href": "/offices/meeting-rooms-in-delhi/day-passes-in-delhi",
+    "title": "Meeting Rooms",
+    "desc": "Find professional spaces for team discussions and client meetings.",
+    "more": "View Meeting Rooms in Noida →",
+    "offer": "Meeting rooms",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/on-demand.webp"
+   },
+   {
+    "href": "/offices/virtual-office-in-delhi",
+    "title": "Virtual Offices",
+    "desc": "Explore business address solutions without renting a physical office.",
+    "more": "View Virtual Offices in Noida →",
+    "offer": "Virtual offices",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/virtual-office.webp"
+   },
+   {
+    "href": "/offices/private-cabins-in-delhi",
+    "title": "Private Cabins",
+    "desc": "Explore private, furnished workspaces for focused teams.",
+    "more": "View Private Cabins in Noida →",
+    "offer": "Private cabins",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/private-cabins.webp"
+   },
+   {
+    "href": "/offices/private-suites-in-delhi",
+    "title": "Dedicated Desks",
+    "desc": "Find a dedicated workstation within a professional shared office.",
+    "more": "View Dedicated Desks in Noida →",
+    "offer": "Dedicated desks",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/private-suites.webp"
+   },
+   {
+    "href": "/offices/managed-office-space-in-delhi",
+    "title": "Managed Offices",
+    "desc": "Build a managed office around your headcount, layout and operational needs.",
+    "more": "View Managed Offices in Noida →",
+    "offer": "Managed offices",
+    "button": "Enquire",
+    "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/home-page/office-space-solutions/managed-space.webp"
+   }
+  ],
+  "other": {
+   "tag": "Other",
+   "title": "Need a Custom Workspace?",
+   "desc": "Planning a larger enterprise office, dedicated team floor or tailored layout? Share your headcount and requirements to explore suitable centres.",
+   "offer": "Other requirement",
+   "button": "Share Your Requirements"
+  }
+ },
+ "tour": {
+  "kicker": "Connect with Us",
+  "h2": "Find the Right Office Space in Noida",
+  "intro": "Tell us your team size, preferred Noida sector and move-in timeline. Our team will help compare suitable offices and arrange a site visit.",
+  "contacts": [
+   {
+    "label": "Call",
+    "href": "tel:9910668152",
+    "value": "99106 68152"
+   },
+   {
+    "label": "Email",
+    "href": "mailto:info@onwardworkspaces.com",
+    "value": "info@onwardworkspaces.com"
+   },
+   {
+    "label": "Head Office",
+    "href": "",
+    "value": "Ground Floor, E-44/3, Okhla Industrial Area Phase II, New Delhi 110020"
+   }
+  ],
+  "formTitle": "Tell Us Your Requirements",
+  "formSub": "Our team will get in touch with you.",
+  "submit": "Connect with Us"
+ },
+ "reviews": {
+  "kicker": "Client Reviews",
+  "h2": "What Our Clients Say",
+  "rating": "4.6",
+  "ratingNote": "Google rating [confirm] · [ADD] reviews",
+  "quotes": [
+   {
+    "text": "[ADD: real review text, from a managed office client]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "Managed office · [Centre] · Source: Google"
+   },
+   {
+    "text": "[ADD: real review text, from a coworking member]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "Coworking · [Centre] · Source: Google"
+   },
+   {
+    "text": "[ADD: real review text, from a Noida client]",
+    "name": "[Name]",
+    "role": "[Role], [Company]",
+    "detail": "[Format] · [Centre] · Source: Google"
+   }
+  ]
+ },
+ "faq": {
+  "kicker": "FAQs",
+  "h2": "Frequently Asked Questions",
+  "items": [
+   {
+    "q": "Where can I find coworking space in Noida with Onward Workspaces?",
+    "a": "Our Sector 126 centre offers coworking space in Noida. You can also explore custom-built managed offices in Sector 4 and Sector 132. Compare these locations based on commute, team size and office requirements."
+   },
+   {
+    "q": "What types of office space in Noida can I explore?",
+    "a": "Explore flexible coworking and private workspace configurations in Sector 126, or custom-built managed offices in Sector 4 and Sector 132. Request a proposal to confirm the formats and amenities available for your team."
+   },
+   {
+    "q": "What is the difference between coworking and a managed office?",
+    "a": "Coworking provides flexible seating in a shared professional environment. Managed offices offer a dedicated workspace tailored to your organisation, including layout, fit-out and ongoing workspace operations."
+   },
+   {
+    "q": "How much does office space for rent in Noida cost?",
+    "a": "Coworking in Sector 126 starts at ₹8,500 per seat, subject to availability. Custom-built offices in Sector 4 and Sector 132 are quoted separately. Request a written quotation confirming billing frequency, taxes and inclusions."
+   },
+   {
+    "q": "Can enterprises customise office space in Noida for large teams?",
+    "a": "Yes. Our custom-built office centres in Sector 4 and Sector 132 have listed capacities of 900+ and 3,300+ seats respectively. Share your headcount, desired layout and growth plans to evaluate a suitable managed office."
+   },
+   {
+    "q": "Can I book meeting rooms and flexible day access in Noida?",
+    "a": "Meeting rooms are available at selected Noida centres. Ask our team to confirm day access, booking availability, facilities and any applicable charges at your preferred location."
+   },
+   {
+    "q": "How can I book a site visit for office space in Noida?",
+    "a": "Share your team size, preferred Noida sector and move-in timeline through the enquiry form or call 99106 68152. Our team will help shortlist suitable workspaces and arrange a site visit."
+   }
+  ]
+ },
+ "mapConsts": {
+  "KX": 5868.0,
+  "KY": 6654.0,
+  "LON0": 76.8,
+  "LAT0": 28.9,
+  "KM": 60.0
+ },
+ "LOC": {
+  "sector-4": {
+   "n": "Sector 4",
+   "ll": [
+    28.587,
+    77.316
+   ],
+   "pl": "Pricing",
+   "pv": "On Request",
+   "pu": "",
+   "side": "",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/map-pop-ups-micro-markets-in-noida/sector-4.webp",
+   "centres": [
+    [
+     "Sector 4, Noida",
+     "Managed Office · 900+ seats",
+     "/noida/sector-4",
+     "Sector 4, Noida"
+    ]
+   ]
+  },
+  "sector-126": {
+   "n": "Sector 126",
+   "ll": [
+    28.543,
+    77.337
+   ],
+   "pl": "Starts from",
+   "pv": "₹8,500",
+   "pu": "/ seat",
+   "side": "",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/map-pop-ups-micro-markets-in-noida/sector-126.webp",
+   "centres": [
+    [
+     "Ace Studio, Sector 126",
+     "Coworking space · 480+ seats",
+     "/noida/sector-126",
+     "Sector 126, Noida"
+    ]
+   ]
+  },
+  "sector-132": {
+   "n": "Sector 132",
+   "ll": [
+    28.512,
+    77.401
+   ],
+   "pl": "Pricing",
+   "pv": "On Request",
+   "pu": "",
+   "side": "",
+   "img": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/map-pop-ups-micro-markets-in-noida/sector-132.webp",
+   "centres": [
+    [
+     "ACE Capitol, Sector 132",
+     "Managed Office · 3,300+ seats",
+     "/noida/sector-132",
+     "Sector 132, Noida"
+    ]
+   ]
+  }
+ },
+ "AREAS": [
+  [
+   "Sector 18",
+   28.57,
+   77.326,
+   2
+  ],
+  [
+   "Noida City Centre",
+   28.5745,
+   77.356,
+   2
+  ],
+  [
+   "Sector 62",
+   28.627,
+   77.365,
+   2
+  ],
+  [
+   "Mayur Vihar",
+   28.608,
+   77.295,
+   2
+  ],
+  [
+   "Greater Noida",
+   28.4744,
+   77.504,
+   1
+  ],
+  [
+   "Botanical Garden",
+   28.564,
+   77.3345,
+   3
+  ],
+  [
+   "Sector 137",
+   28.511,
+   77.408,
+   3
+  ],
+  [
+   "Okhla",
+   28.545,
+   77.28,
+   2
+  ],
+  [
+   "Kalindi Kunj",
+   28.5694,
+   77.3112,
+   3
+  ]
+ ],
+ "CITIES": [
+  [
+   "New Delhi",
+   28.6139,
+   77.209
+  ],
+  [
+   "Gurugram",
+   28.4595,
+   77.0266
+  ],
+  [
+   "Faridabad",
+   28.4089,
+   77.3178
+  ],
+  [
+   "Ghaziabad",
+   28.6692,
+   77.4538
+  ]
+ ],
+ "METRO": {},
+ "svgInner": "\n              <rect x=\"-99999\" y=\"-99999\" width=\"199998\" height=\"199998\" fill=\"#F1F0EC\"/>\n              <ellipse cx=\"2463\" cy=\"2041\" rx=\"54\" ry=\"42\" transform=\"rotate(0 2463 2041)\" fill=\"#CFE8C8\"/><ellipse cx=\"2952\" cy=\"2316\" rx=\"84\" ry=\"42\" transform=\"rotate(-30 2952 2316)\" fill=\"#CFE8C8\"/><ellipse cx=\"2347\" cy=\"2575\" rx=\"78\" ry=\"54\" transform=\"rotate(0 2347 2575)\" fill=\"#CFE8C8\"/><ellipse cx=\"2200\" cy=\"1896\" rx=\"48\" ry=\"192\" transform=\"rotate(25 2200 1896)\" fill=\"#CFE8C8\"/><ellipse cx=\"2142\" cy=\"2329\" rx=\"132\" ry=\"60\" transform=\"rotate(20 2142 2329)\" fill=\"#CFE8C8\"/><ellipse cx=\"2629\" cy=\"1910\" rx=\"60\" ry=\"30\" transform=\"rotate(0 2629 1910)\" fill=\"#CFE8C8\"/><ellipse cx=\"2629\" cy=\"2375\" rx=\"33\" ry=\"24\" transform=\"rotate(0 2629 2375)\" fill=\"#CFE8C8\"/>\n              <path d=\"M2360 -283L2404 -234L2446 -158L2469 -96L2464 -40L2424 18L2360 153L2445 375L2385 520L2338 578L2321 620L2323 704L2334 726L2361 732L2424 728L2444 743L2446 781L2440 825L2444 860L2434 864L2444 1001L2460 1032L2513 1073L2524 1112L2517 1191L2487 1326L2483 1371M2483 1371L2483 1371M2483 1371L2523 1454L2608 1595L2641 1682L2659 1928L2694 2045L2875 2137L2953 2243L3095 2530L3141 2609L3189 2673L3244 2716L3305 2731L3386 2767L3395 2845L3380 2923L3387 2958L3432 2944L3535 2879L3566 2867L3611 2894L3621 2929L3623 2968L3665 3048L3669 3090L3686 3123L3748 3136L3853 3097L3907 3098L3930 3161L3921 3349L3965 3384L4090 3371L3943 3723L3910 3891\" fill=\"none\" stroke=\"#A8D5F0\" stroke-width=\"13\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M1839 -71L1960 314L2057 670L2178 1027L2347 1576M2347 1576L3025 1466L3243 1494L3630 1576M3872 1631L4138 1549L4501 1466M3630 1576L3775 1631L3872 1631M2347 1576L2372 1713M-387 616L-218 808L-49 972L24 1027L339 1082L435 1137L726 1357L1089 1466L1525 1549L1912 1658L2178 1713L2372 1713M1331 2921L1428 2811L1525 2729L1912 2262L2226 1878L2372 1713M4647 2399L4453 2290L3945 1713L3872 1631M363 3881L653 3579L1234 3031L1331 2921M2372 1713L2589 2015L2735 2262L3001 2756L3049 2893L3098 3113L3122 3470L3073 3772\" fill=\"none\" stroke=\"#E4B94F\" stroke-width=\"7\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M1839 -71L1960 314L2057 670L2178 1027L2347 1576M2347 1576L3025 1466L3243 1494L3630 1576M3872 1631L4138 1549L4501 1466M3630 1576L3775 1631L3872 1631M2347 1576L2372 1713M-387 616L-218 808L-49 972L24 1027L339 1082L435 1137L726 1357L1089 1466L1525 1549L1912 1658L2178 1713L2372 1713M1331 2921L1428 2811L1525 2729L1912 2262L2226 1878L2372 1713M4647 2399L4453 2290L3945 1713L3872 1631M363 3881L653 3579L1234 3031L1331 2921M2372 1713L2589 2015L2735 2262L3001 2756L3049 2893L3098 3113L3122 3470L3073 3772\" fill=\"none\" stroke=\"#FDE293\" stroke-width=\"4.5\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n              <path d=\"M3115 1785L3171 1839L3176 1961L3149 1985L3089 2007L3012 2021L2994 2058L2931 2125L2928 2187L3032 2323L3052 2378L3128 2445L3146 2499L3213 2525L3201 2574L3147 2633L3091 2729L3030 2752L3031 2764L3016 2771L2973 2733L2936 2731L2937 2701L2874 2685L2792 2709L2774 2721L2770 2749L2679 2769L2599 2811L2547 2859L2541 2942L2550 2964L2583 2968L2642 3024L2640 3121L2660 3120L2638 3167L2500 3242L2451 3249L2452 3258L2361 3275L2316 3269L2290 3283L2244 3265L2196 3299L2142 3228L2148 3156L2130 3136L2040 3079L2003 3083L1929 3042L1892 3036L1889 2938L1823 2854L1837 2853L1882 2690L1747 2630L1737 2614L1753 2585L1732 2572L1598 2527L1569 2581L1511 2576L1444 2551L1457 2524L1420 2490L1364 2455L1316 2442L1253 2392L1219 2390L1202 2401L1181 2453L1273 2518L1235 2564L1155 2531L1121 2572L1047 2521L899 2630L840 2632L787 2595L749 2591L709 2616L684 2591L633 2573L603 2602L577 2602L542 2656L502 2653L473 2623L512 2527L453 2497L425 2456L427 2441L396 2422L379 2372L265 2327L228 2177L231 2112L271 2098L378 2092L420 1979L459 1934L508 1792L545 1786L625 1839L670 1782L700 1787L793 1874L835 1817L848 1776L807 1752L733 1666L792 1548L910 1530L927 1429L986 1336L888 1264L869 1246L937 1134L936 1105L915 1077L931 1045L848 973L859 942L914 882L876 820L887 756L904 732L860 682L834 677L874 560L887 545L949 566L967 533L961 514L973 481L1016 487L1031 515L1058 523L1121 411L1222 395L1311 405L1409 454L1425 432L1419 416L1438 397L1443 349L1516 213L1532 194L1580 219L1592 208L1611 218L1638 188L1631 151L1659 110L1688 128L1689 170L1741 194L1818 200L1886 279L1903 281L1909 264L1949 244L1994 251L2027 312L2005 358L2008 403L2035 413L2099 420L2094 406L2148 337L2183 333L2189 284L2200 276L2388 271L2389 286L2416 281L2433 377L2486 473L2488 501L2459 555L2457 608L2440 616L2414 598L2348 582L2329 677L2406 713L2454 762L2514 755L2538 768L2491 808L2501 866L2575 935L2633 962L2682 957L2692 1005L2670 1039L2674 1069L2705 1103L2781 1088L2819 1111L2855 1166L2882 1183L2859 1250L2877 1284L2917 1299L2926 1265L2970 1237L3011 1245L3022 1230L3062 1248L3069 1240L3115 1245L3083 1273L3086 1312L3072 1340L3111 1397L3128 1453L3097 1483L3073 1481L3054 1653L3029 1720L3087 1775L3115 1785Z\" fill=\"none\" stroke=\"#5F6368\" stroke-width=\"1.6\" stroke-dasharray=\"1.5 4\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\" stroke-linejoin=\"round\"/>\n            ",
+ "heroImage": "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/top-section-hero-image-managed-office-space-in-noida.webp",
+ "slug": "noida"
+}
