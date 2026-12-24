@@ -27,7 +27,7 @@ export default function CityPage({ data }: { data: CityPageData }) {
 
   return (
     <>
-      <Header alwaysSolid />
+      <Header />
       <main className="cp" id="main">
         <section className="hero" aria-labelledby="h1">
           <Image
