@@ -112,7 +112,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
           : "bg-transparent border-b border-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between h-20">
         {/* Brand Logo */}
         <Link href="/" id="header-logo" className="flex items-center group py-1 shrink-0">
           <Image
@@ -125,7 +125,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
         </Link>
 
         {/* Desktop Navigation Links — centered */}
-        <nav className="hidden lg:flex items-center justify-center gap-8 flex-1">
+        <nav className="hidden lg:flex items-center justify-center gap-10 flex-1">
           <Link
             href="/"
             className="relative text-sm font-medium text-white/90 hover:text-white transition-colors py-3"

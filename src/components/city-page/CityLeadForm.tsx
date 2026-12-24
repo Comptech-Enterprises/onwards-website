@@ -134,8 +134,9 @@ export default function CityLeadForm({
         name="area"
         {...(onAreaChange
           ? { value: area, onChange: (e) => onAreaChange(e.target.value) }
-          : {})}
+          : { defaultValue: "" })}
       >
+        {!onAreaChange && <option value="" disabled>Select area</option>}
         {areas.map((o) => (
           <option key={o}>{o}</option>
         ))}
