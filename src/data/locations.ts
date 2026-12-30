@@ -15,6 +15,17 @@ export interface CentreCopy {
   price?: string;
 }
 
+export interface ClientLogo {
+  src: string;
+  alt: string;
+  height?: number;
+}
+
+export interface FaqGroup {
+  category: string;
+  items: { q: string; a: string }[];
+}
+
 export interface AreaDetail {
   slug: string;
   name: string;
@@ -30,6 +41,9 @@ export interface AreaDetail {
   mapPopupImg?: string;
   gallery: string[];
   clients?: string[];
+  clientLogos?: ClientLogo[];
+  clientsHeading?: string;
+  clientsSubheading?: string;
   centreCopy?: {
     managed?: CentreCopy;
     coworking?: CentreCopy;
@@ -39,6 +53,13 @@ export interface AreaDetail {
   metaDescription?: string;
   contactBody?: string;
   faqs?: { q: string; a: string }[];
+  groupedFaqs?: FaqGroup[];
+  lede?: string;
+  amenities?: string[];
+  centresHeading?: string;
+  centresSubheading?: string;
+  ctaHeading?: string;
+  ctaDescription?: string;
   cardHeading?: string;
   h1?: string;
   cardCopy?: {
@@ -180,6 +201,37 @@ export const delhiCity: CityData = {
       },
       description:
         "Looking for a coworking space in Okhla Phase 2 or a private office in Okhla Phase 2, Delhi? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Explore flexible cabins, dedicated desks and Custom-Built office space in Okhla Phase 2 across two centres designed for growing businesses and enterprise teams.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/zoho-dark.png", alt: "Zoho logo", height: 33 },
+        { src: "/images/micro-market/logos/knight-frank-dark.png", alt: "Knight Frank logo", height: 31 },
+        { src: "/images/micro-market/logos/broomees-dark.svg", alt: "Broomees logo", height: 18 },
+        { src: "/images/micro-market/logos/steampro-dark.png", alt: "Steam Pro logo", height: 30 },
+        { src: "/images/micro-market/logos/credgenics-dark.png", alt: "Credgenics logo", height: 22 },
+        { src: "/images/micro-market/logos/blur-dark.png", alt: "Blur logo", height: 30 },
+      ],
+      clientsHeading: "Enterprises at Okhla Phase 2",
+      clientsSubheading: "Discover the businesses that call Onward Workspaces in Okhla Phase 2 their workplace.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What options are available for coworking space in Okhla Phase 2?", a: "Onward Workspaces offers private cabins, dedicated desks, meeting rooms, day passes and virtual offices in Okhla Phase 2. Availability depends on the workspace type and your team’s requirements." },
+          { q: "Can I visit a coworking space in Okhla Phase 2 before booking?", a: "Yes. Schedule a site visit to explore the centre, assess the facilities and review workspace options. Day passes are also available for businesses that want to try the space." },
+        ] },
+        { category: "Custom-Built Offices", items: [
+          { q: "Can I get customised office space in Okhla Phase 2?", a: "Yes. Onward Workspaces offers Custom-Built offices with layouts tailored to your business. We handle design, fit-out and daily operations, with a dedicated entrance for the Custom-Built floor." },
+          { q: "How long does a Custom-Built office take to set up?", a: "The move-in timeline depends on the office size, design, fit-out and availability. Share your requirements with our team to receive a proposed delivery schedule." },
+          { q: "Is Custom-Built office space suitable for large enterprise teams?", a: "Yes. Our Okhla Phase 2 Custom-Built office has a capacity of 130+ seats. Share your team size, layout requirements and growth plans so we can assess a suitable configuration." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Is office space in Okhla Phase 2 accessible by metro?", a: "Okhla Phase 2 is served by the Delhi Metro network. Our team can confirm the nearest station and route for your selected centre when arranging your site visit." },
+          { q: "How much does office space for rent in Okhla Phase 2 cost?", a: "Coworking starts at ₹8,000 per seat per month, subject to availability. Final pricing depends on the workspace type, team size and contract term. Custom-Built offices are quoted to your requirements. Contact us for a written quote and applicable taxes." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Refreshments", "Power Backup", "Reception and Support"],
+      centresHeading: "Office Space for Rent in Okhla Phase 2",
+      centresSubheading: "Compare coworking and Custom-Built offices. Coworking starts at ₹8,000 per seat per month, with Custom-Built offices quoted to your requirements.",
+      ctaHeading: "Visit Our Okhla Phase 2 Centres",
+      ctaDescription: "Share your team size and workspace requirements. Our team will help you shortlist the right office and arrange a site visit.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1773!2d77.2608127!3d28.5354842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce15eeab4f8df%3A0x59d58a0733101e7b!2sOnward+Workspaces-+Okhla+Industrial+Area!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -258,6 +310,36 @@ export const delhiCity: CityData = {
       },
       description:
         "Looking for coworking space in Okhla Phase 3 or a private office in Okhla Phase 3, Delhi? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Find flexible coworking and Custom-Built office space in Okhla Phase 3 across three centres designed for growing companies and enterprise teams.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/dp-world-dark.png", alt: "DP World logo", height: 40 },
+        { src: "/images/micro-market/logos/thermax-dark.png", alt: "Thermax logo", height: 46 },
+        { src: "/images/micro-market/logos/teleperformance-dark.png", alt: "Teleperformance logo", height: 23 },
+        { src: "/images/micro-market/logos/hudle-dark.png", alt: "Hudle logo", height: 32 },
+        { src: "/images/micro-market/logos/bluent-dark.png", alt: "BluEnt logo", height: 24 },
+        { src: "/images/micro-market/logos/identiqa-dark.png", alt: "Identiqa logo", height: 27 },
+      ],
+      clientsHeading: "Enterprises at Okhla Phase 3",
+      clientsSubheading: "Meet the businesses that have chosen Onward Workspaces in Okhla Phase 3.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What options are available for coworking space in Okhla Phase 3?", a: "Onward Workspaces offers private cabins, dedicated desks, meeting rooms and day passes at its Okhla Phase 3 coworking centre, which has a capacity of 870+ seats. Contact our team to confirm availability." },
+          { q: "Can I try a coworking space in Okhla Phase 3 before booking?", a: "Yes. Day passes let you experience the coworking centre for a day. You can also arrange a site visit to assess the workspace, amenities and seating options for your team." },
+        ] },
+        { category: "Custom-Built Offices", items: [
+          { q: "Is office space in Okhla Phase 3 suitable for large enterprise teams?", a: "Onward Workspaces has two Custom-Built office centres in Okhla Phase 3, with capacities of 300+ and 200+ seats respectively. Share your headcount and layout requirements so we can recommend a suitable centre." },
+          { q: "Can I customise an office to suit my business requirements?", a: "Yes. Our Custom-Built offices can be designed around your team size, operational needs and preferred layout. Onward Workspaces handles the design, fit-out and daily office operations." },
+        ] },
+        { category: "Pricing and Site Visits", items: [
+          { q: "How much does office space for rent in Okhla Phase 3 cost?", a: "Coworking starts at ₹12,000 per seat per month, subject to availability. Final pricing depends on workspace type, team size and contract term. Custom-Built offices are quoted to your brief. Request a written quote for pricing and applicable taxes." },
+          { q: "How can I schedule a site visit in Okhla Phase 3?", a: "Submit an enquiry with your preferred workspace, team size and move-in timeline. Our team will shortlist suitable centres and arrange a tour to help you evaluate the office before booking." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Refreshments", "Power Backup", "Reception and Support"],
+      centresHeading: "Office Space for Rent in Okhla Phase 3",
+      centresSubheading: "Compare three centres offering flexible coworking from ₹12,000 per seat per month and Custom-Built offices with tailored pricing.",
+      ctaHeading: "Visit Our Okhla Phase 3 Centres",
+      ctaDescription: "Share your workspace requirements. We will help you compare centres and schedule a site visit for your team.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.2!2d77.2750!3d28.5250!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3e1a4b0b0b1%3A0x1234567891!2sOkhla+Phase+3%2C+New+Delhi!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -312,6 +394,30 @@ export const delhiCity: CityData = {
       },
       description:
         "Looking for coworking space in Mohan Estate or a private office in Mohan Estate, Delhi? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Explore flexible cabins, dedicated desks and meeting rooms in Mohan Cooperative, South Delhi, at a centre designed for growing businesses and teams.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/instantpay-dark.png", alt: "Instantpay logo", height: 28 },
+        { src: "/images/micro-market/logos/terra-modus-dark.png", alt: "Terra Modus logo", height: 34 },
+        { src: "/images/micro-market/logos/nvm-infotech-dark.png", alt: "NVM Infotech logo", height: 24 },
+      ],
+      clientsHeading: "Enterprises at Mohan Cooperative",
+      clientsSubheading: "Discover the businesses that call Onward Workspaces in Mohan Cooperative their workplace.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What options are available for coworking space in Mohan Estate?", a: "Onward Workspaces offers private cabins, dedicated desks, meeting rooms and day passes at its Mohan Cooperative centre, which has a capacity of 480+ seats. Contact our team to confirm availability." },
+          { q: "Can I visit the Mohan Estate coworking centre before booking?", a: "Yes. Schedule a site visit to explore the centre, assess the facilities and review seating options for your team. Day passes are also available for businesses that want to try the space." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Is office space in Mohan Estate accessible by metro?", a: "Our Mohan Cooperative centre is close to Mohan Estate Metro Station. Our team can share directions and parking details when arranging your site visit." },
+          { q: "How much does office space for rent in Mohan Estate cost?", a: "Coworking starts at ₹7,000 per seat per month, subject to availability. Final pricing depends on the workspace type, team size and contract term. Contact us for a written quote and applicable taxes." },
+          { q: "How can I schedule a site visit in Mohan Estate?", a: "Submit an enquiry with your preferred workspace, team size and move-in timeline. Our team will confirm available seats and arrange a tour of the Mohan Cooperative centre." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Refreshments", "Power Backup", "Reception and Support"],
+      centresHeading: "Office Space for Rent in Mohan Estate",
+      centresSubheading: "Explore a 480+ seat coworking centre in Mohan Cooperative, with coworking starting at ₹7,000 per seat per month.",
+      ctaHeading: "Visit Our Mohan Cooperative Centre",
+      ctaDescription: "Share your team size and workspace requirements. Our team will help you find the right setup and arrange a site visit.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.5!2d77.2800!3d28.5180!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3e1a4b0b0b1%3A0x1234567892!2sMohan+Cooperative+Industrial+Estate%2C+New+Delhi!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -374,6 +480,36 @@ export const delhiCity: CityData = {
       },
       description:
         "Looking for coworking space in Connaught Place or a private office in Connaught Place, Delhi? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Find office space in Connaught Place for your business. Choose coworking at ECE House or a dedicated managed office at L Block, in the heart of Central Delhi.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/pfc-dark.png", alt: "PFC logo", height: 46 },
+        { src: "/images/micro-market/logos/nuvama-dark.png", alt: "Nuvama logo", height: 25 },
+        { src: "/images/micro-market/logos/bnp-paribas-dark.png", alt: "BNP Paribas logo", height: 23 },
+        { src: "/images/micro-market/logos/buglerock-dark.png", alt: "BugleRock logo", height: 24 },
+        { src: "/images/micro-market/logos/neo-dark.png", alt: "Neo logo", height: 46 },
+      ],
+      clientsHeading: "Enterprises at Connaught Place",
+      clientsSubheading: "Meet the businesses that choose Onward Workspaces in Central Delhi.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What options are available for coworking space in Connaught Place?", a: "ECE House provides a coworking centre with 250+ seats. Discuss private workspace requirements, team seating and meeting facilities with our team based on current availability." },
+          { q: "Can I visit the coworking centre before booking?", a: "Yes. Arrange a site visit to ECE House to assess its workspace configuration, meeting facilities and daily access. You can also request a tour of the L Block managed office." },
+        ] },
+        { category: "Managed Offices", items: [
+          { q: "Can I find a dedicated office space in Connaught Place for rent?", a: "Onward Workspaces offers a managed office at L Block with 240+ seats. Share your headcount and design requirements to discuss an exclusive workplace and a tailored commercial proposal." },
+          { q: "Which Connaught Place centre is suitable for enterprise teams?", a: "ECE House suits businesses considering flexible seating, while L Block offers dedicated managed office space. The best option depends on your team size, privacy requirements and preferred move-in date." },
+          { q: "What amenities are available at the Connaught Place centres?", a: "The published centre listings include internet, meeting rooms, café access and IT support. The L Block office also lists a dedicated entrance and tailored layout. Confirm plan-specific inclusions." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Are these offices accessible from Rajiv Chowk Metro Station?", a: "Both centres are listed close to Rajiv Chowk Metro Station. ECE House is on Kasturba Gandhi Marg, while the managed office is at L-51 to 54, Connaught Circus." },
+          { q: "How much does office space in Connaught Place cost?", a: "Coworking at ECE House starts from ₹39,000 per seat. L Block managed office pricing is on request. Ask for an itemised quotation covering billing period, taxes, deposit and services." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space in Connaught Place",
+      centresSubheading: "Explore two centres: 250+ seats at ECE House from ₹39,000 per seat, and 240+ seats in a managed office at L Block, with pricing on request.",
+      ctaHeading: "Visit Our Connaught Place Centres",
+      ctaDescription: "Explore our Connaught Place centres and share your workplace requirements. We will help you compare flexible seating and dedicated office options.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.5!2d77.2170!3d28.6320!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0xcdee88e47393c3f1!2sConnaught+Place%2C+New+Delhi!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -431,6 +567,20 @@ export const delhiCity: CityData = {
       },
       description:
         "Looking for coworking space in Janakpuri or a private office in Janakpuri, Delhi? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Looking for office space for rent in Janakpuri? Explore flexible workspaces in West Delhi with Onward Workspaces. Find a professional setting suited to your team's seating, privacy and operational requirements.",
+      groupedFaqs: [
+        { category: "", items: [
+          { q: "Where can I find coworking space in Janakpuri?", a: "Onward Workspaces has a coworking centre in Janakpuri, West Delhi. Businesses can explore workspace configurations based on headcount, desired privacy and operational needs. Contact our team to confirm available inventory and schedule a tour." },
+          { q: "What types of office space for rent in Janakpuri are available?", a: "Explore flexible coworking options suited to growing businesses. If your team needs a private office or managed workspace, discuss your preferred layout, seating and service requirements with us to confirm suitable inventory." },
+          { q: "How much does coworking in Janakpuri cost?", a: "The Janakpuri centre lists a starting rate of ₹12,000 per seat. Final pricing depends on team size, workspace configuration, agreement terms and availability. Request an itemised quotation confirming billing frequency, applicable taxes and inclusions." },
+          { q: "Can growing businesses arrange a site visit in Janakpuri?", a: "Yes. Share your team size, preferred move-in date and contact details through our enquiry form. Our team can arrange a suitable tour so you can assess the workspace layout, meeting facilities, access and commute before deciding." },
+          { q: "What should businesses check before renting an office in Janakpuri?", a: "Review seating availability, accessibility, workspace privacy, service inclusions, internet and meeting room policies. Confirm total costs, security deposit, notice period and lock-in terms in writing before finalising the workspace." },
+        ] },
+      ],
+      centresHeading: "Explore Coworking in Janakpuri",
+      centresSubheading: "1 centre · Coworking",
+      ctaHeading: "Book a Workspace Tour or Request Pricing",
+      ctaDescription: "Planning your next office in West Delhi? Share your team size and workspace requirements. Our team will help you explore suitable configurations, confirm pricing and arrange a site visit.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.8!2d77.0860!3d28.6200!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d04b0b0b0b1%3A0x1234567893!2sJanakpuri+District+Centre%2C+New+Delhi!5e0!3m2!1sen!2sin!4v1",
     },
   ],
@@ -519,6 +669,36 @@ export const noidaCity: CityData = {
       },
       description:
         "Looking for coworking space in Sector 4 or a private office in Sector 4, Noida? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Establish a dedicated workplace in Sector 4, Noida. For businesses comparing coworking space in Noida Sector 4, our managed office offers a tailored alternative.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/accenture-dark.png", alt: "Accenture logo", height: 26 },
+        { src: "/images/micro-market/logos/opraah-dark.png", alt: "Opraah FX logo", height: 27 },
+        { src: "/images/micro-market/logos/tvs-dark.png", alt: "TVS Supply Chain Solutions logo", height: 46 },
+        { src: "/images/micro-market/logos/wow-momo-dark.png", alt: "Wow! Momo logo", height: 39 },
+        { src: "/images/micro-market/logos/channelplay-dark.png", alt: "Channelplay logo", height: 23 },
+      ],
+      clientsHeading: "Enterprises in Noida",
+      clientsSubheading: "Meet the businesses that choose Onward Workspaces in Noida.",
+      groupedFaqs: [
+        { category: "Workspace Options", items: [
+          { q: "What office space for rent in Noida Sector 4 does Onward offer?", a: "Onward Workspaces lists a dedicated managed office with 900+ seats at A-110, Sector 4. Businesses can request a layout and commercial proposal based on current availability." },
+          { q: "Is coworking space in Noida Sector 4 available at this centre?", a: "The Sector 4 centre is currently listed as a managed office rather than a separate coworking centre. Discuss your seating needs with our team to determine the right solution." },
+        ] },
+        { category: "Managed Offices", items: [
+          { q: "Can the managed office be tailored to my organisation?", a: "The centre lists tailored layout and IT options and a branded workspace. Discuss your design, operational requirements and preferred move-in date to establish the scope." },
+          { q: "Is the Sector 4 centre suitable for larger corporate teams?", a: "The centre has a published capacity of 900+ seats, making it worth assessing for enterprise workplace requirements. Our team can confirm available capacity and the space allocation for your headcount." },
+          { q: "What facilities are available in the Sector 4 managed office?", a: "The published listing includes power backup, IT support, meeting rooms, café access and housekeeping. Confirm the service inclusions, access rights and any additional charges in your proposal." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Which metro station serves the Sector 4 office?", a: "The centre at A-110 is listed near Noida Sector 16 Metro Station. Our team can provide the recommended route and access instructions when arranging a site visit." },
+          { q: "How much does office space for rent in Noida Sector 4 cost?", a: "Managed office pricing is provided on request. Your quotation will depend on seating, layout, fit-out scope, service inclusions and agreement terms. Request a detailed commercial proposal." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Managed Office Space in Noida Sector 4",
+      centresSubheading: "Explore our 900+ seat managed office at A-110, Sector 4, near Noida Sector 16 Metro Station. Pricing is tailored to your requirements.",
+      ctaHeading: "Visit Our Noida Sector 4 Centre",
+      ctaDescription: "Tell us your headcount, layout preferences and business requirements. Our team will arrange a visit and prepare a suitable managed office proposal.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.5!2d77.3150!3d28.5850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce45f95d0f0f1%3A0x1234567894!2sSector+4%2C+Noida!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -576,6 +756,37 @@ export const noidaCity: CityData = {
       },
       description:
         "Looking for coworking space in Sector 126 or a private office in Sector 126, Noida? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Build your next workplace at Ace Studio. Explore flexible office space in Noida Sector 126 with team seating, meeting rooms and operational support for growing businesses.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/accenture-dark.png", alt: "Accenture logo", height: 26 },
+        { src: "/images/micro-market/logos/opraah-dark.png", alt: "Opraah FX logo", height: 27 },
+        { src: "/images/micro-market/logos/tvs-dark.png", alt: "TVS Supply Chain Solutions logo", height: 46 },
+        { src: "/images/micro-market/logos/channelplay-dark.png", alt: "Channelplay logo", height: 23 },
+        { src: "/images/micro-market/logos/wow-momo-dark.png", alt: "Wow! Momo logo", height: 39 },
+        { src: "/images/micro-market/logos/credgenics-dark.png", alt: "Credgenics logo", height: 22 },
+      ],
+      clientsHeading: "Enterprises at Noida",
+      clientsSubheading: "Meet the businesses that choose Onward Workspaces for their workplace in Noida.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What coworking space in Noida Sector 126 does Onward offer?", a: "Our Ace Studio centre has a capacity of 480+ seats. Businesses can discuss team seating, private workspace requirements and meeting room access, subject to current availability." },
+          { q: "Can I visit the Sector 126 coworking centre before booking?", a: "Yes. Arrange a site visit to review the workspace layout, meeting facilities and team seating options. Our team can help assess the space against your business requirements." },
+        ] },
+        { category: "Office Space for Businesses", items: [
+          { q: "Can I find private office space in Noida Sector 126?", a: "Share your team size, preferred layout and privacy requirements. Onward Workspaces can confirm suitable private office or team seating configurations at Ace Studio based on available inventory." },
+          { q: "Is Sector 126 suitable for growing businesses and enterprise teams?", a: "Yes. The centre offers professional workspace infrastructure, meeting facilities and workplace support. Discuss your headcount, move-in timeline and expansion requirements with our team." },
+          { q: "What amenities are available at the Sector 126 centre?", a: "Amenities include high-speed internet, meeting rooms, café access, backup power, parking, IT assistance and housekeeping. Confirm services and access conditions for your selected plan." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Where is the Onward Workspaces centre in Noida Sector 126?", a: "The centre is on the third and fourth floors of Ace Studio, Plot 1B, Raipur Khadar, Sector 126, Noida. Contact our team for directions and help planning your visit." },
+          { q: "How much does office space for rent in Noida Sector 126 cost?", a: "Coworking starts from ₹8,500 per seat. Final pricing depends on team size, workspace layout, contract terms and availability. Request a quote confirming taxes, billing frequency and inclusions." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space for Rent in Noida Sector 126",
+      centresSubheading: "Explore our 480+ seat coworking centre at Ace Studio, with pricing from ₹8,500 per seat. Find a workspace aligned with your team size and operational needs.",
+      ctaHeading: "Visit Our Noida Sector 126 Centre",
+      ctaDescription: "Share your team size and workspace requirements. Our team will help you shortlist suitable office configurations at Ace Studio and arrange a site visit.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.0!2d77.3650!3d28.5050!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce45f95d0f0f1%3A0x1234567895!2sSector+126%2C+Noida!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -586,7 +797,7 @@ export const noidaCity: CityData = {
       address: "Sector 132 Expressway Commercial Hub, Noida",
       seats: "520+ Desks",
       transit: "Noida Expressway Arterial & Sector 137 Metro",
-      highlight: "Sprawling Enterprise Floors with Bespoke Branding",
+      highlight: "Sprawling Enterprise Floors with Custom Branding",
       features: ["Dedicated Entrance", "Private Breakout Zones", "Biometric Turnstiles", "Creche Facility"],
       img: "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/centres-in-noida/sector-132.webp",
       heroBanner: "https://pub-3b83e50fb69e4560821c6dd2d4c277a1.r2.dev/images/redesigned/locations/noida/sector-132-page/top-banner-onward-in-sector-132.webp",
@@ -633,6 +844,37 @@ export const noidaCity: CityData = {
       },
       description:
         "Looking for coworking space in Sector 132 or a private office in Sector 132, Noida? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Build your next enterprise workplace at ACE Capitol on the Noida-Greater Noida Expressway. Explore dedicated floors designed around your team's operational needs.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/accenture-dark.png", alt: "Accenture logo", height: 26 },
+        { src: "/images/micro-market/logos/opraah-dark.png", alt: "Opraah FX logo", height: 27 },
+        { src: "/images/micro-market/logos/tvs-dark.png", alt: "TVS Supply Chain Solutions logo", height: 46 },
+        { src: "/images/micro-market/logos/channelplay-dark.png", alt: "Channelplay logo", height: 23 },
+        { src: "/images/micro-market/logos/wow-momo-dark.png", alt: "Wow! Momo logo", height: 39 },
+        { src: "/images/micro-market/logos/credgenics-dark.png", alt: "Credgenics logo", height: 22 },
+      ],
+      clientsHeading: "Enterprises in Noida",
+      clientsSubheading: "Discover the businesses that choose the Noida Expressway for their workplace.",
+      groupedFaqs: [
+        { category: "Workspace Options", items: [
+          { q: "What types of office space in Noida Sector 132 are available?", a: "Onward Workspaces lists a managed office at ACE Capitol Tower 2 with 3,300+ seats across multiple floors. Discuss your requirements for a dedicated office and available floor configurations." },
+          { q: "Can I visit the office space for rent in Noida Sector 132?", a: "Yes. Arrange a site visit to inspect the building access, available floor layouts, meeting areas and support facilities before requesting a proposal." },
+        ] },
+        { category: "Managed Offices", items: [
+          { q: "Can enterprise teams rent dedicated floors at ACE Capitol?", a: "The centre spans multiple floors and is listed as a managed office. Share your desired floor allocation, headcount and privacy requirements so our team can assess suitable configurations." },
+          { q: "Can the office layout support business expansion?", a: "The published capacity is 3,300+ seats. Discuss current and forecast headcount, layout, technology and branding needs to plan a configuration and assess future expansion options." },
+          { q: "What facilities are available at the Sector 132 centre?", a: "The property lists power backup, tailored layout and IT, meeting rooms, parking, café access and housekeeping. Confirm the exact inclusions for your proposed floor and agreement." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "How is the Sector 132 office connected to the expressway?", a: "ACE Capitol Tower 2 is situated on the Noida-Greater Noida Expressway corridor. The centre lists direct expressway access, making road connectivity an important consideration for corporate teams." },
+          { q: "How much does office space for rent in Sector 132 Noida cost?", a: "Pricing is provided on request for dedicated managed offices. It depends on floor allocation, seating capacity, fit-out requirements and commercial terms. Ask for an itemised proposal." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space for Rent in Noida Sector 132",
+      centresSubheading: "Discover a 3,300+ seat managed office across multiple floors at ACE Capitol Tower 2, with direct expressway access and pricing on request.",
+      ctaHeading: "Visit Our Noida Sector 132 Centre",
+      ctaDescription: "Share your enterprise headcount, floor requirements and move-in timeline. Our team will arrange a site visit and discuss a tailored office proposal.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.5!2d77.3900!3d28.4900!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce45f95d0f0f1%3A0x1234567896!2sSector+132%2C+Noida!5e0!3m2!1sen!2sin!4v1",
     },
   ],
@@ -731,6 +973,37 @@ export const gurgaonCity: CityData = {
       },
       description:
         "Looking for coworking space in Mg Road or a private office in Mg Road, Gurgaon? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "If you are exploring coworking space in MG Road Gurgaon, consider a dedicated managed office near Sikanderpur Metro. Plan your team's workspace around your business needs.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/clarksons-dark.png", alt: "Clarksons logo", height: 21 },
+        { src: "/images/micro-market/logos/sage-dark.png", alt: "Sage logo", height: 30 },
+        { src: "/images/micro-market/logos/invisalign-dark.png", alt: "Invisalign logo", height: 25 },
+        { src: "/images/micro-market/logos/swish-dark.png", alt: "Swish logo", height: 23 },
+        { src: "/images/micro-market/logos/bizmetric-dark.png", alt: "Bizmetric logo", height: 45 },
+        { src: "/images/micro-market/logos/bluepond-dark.png", alt: "Bluepond.ai logo", height: 25 },
+      ],
+      clientsHeading: "Enterprises in Gurgaon",
+      clientsSubheading: "Meet the businesses that choose Gurgaon as their workplace.",
+      groupedFaqs: [
+        { category: "Workspace Options", items: [
+          { q: "Does Onward offer coworking space in MG Road Gurgaon?", a: "The MG Road property is currently listed as a dedicated managed office with 350+ seats, rather than a separate coworking centre. Share your requirements to explore the right workspace format." },
+          { q: "Can I arrange a visit to the office space in MG Road Gurgaon?", a: "Yes. Arrange a visit to the Emaar MGF Capital Tower 1 office to assess the available layout, building access and facilities before requesting a proposal." },
+        ] },
+        { category: "Managed Offices", items: [
+          { q: "Can I rent a dedicated managed office on MG Road?", a: "Onward Workspaces offers a managed office with tailored layout and IT options and branded workspace potential. Availability and terms depend on your scope and headcount." },
+          { q: "Is the MG Road office suitable for a corporate headquarters?", a: "Its commercial tower location and published capacity of 350+ seats make it relevant to organisations evaluating a dedicated office. Discuss your desired layout and operational needs with our team." },
+          { q: "What amenities are available at the MG Road managed office?", a: "Published facilities include power backup, internet access, bookable meeting rooms, pantry or café access and IT support. Confirm the service scope and specific plan inclusions before booking." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "How close is the MG Road office to Sikanderpur Metro?", a: "The property is listed close to Sikanderpur Metro Station, in Emaar MGF Capital Tower 1, Sector 26. Ask our team for directions and exact building access instructions." },
+          { q: "How much does office space for rent in MG Road Gurgaon cost?", a: "Pricing for this managed office is on request. A tailored quotation considers your team size, required fit-out, service scope and contract terms. Request a written commercial proposal." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space for Rent in MG Road Gurgaon",
+      centresSubheading: "Explore our 350+ seat managed office at Emaar MGF Capital Tower 1, near Sikanderpur Metro Station. Request pricing for your team's requirements.",
+      ctaHeading: "Visit Our MG Road Centre",
+      ctaDescription: "Tell us your team size, office layout needs and target move-in date. We will help you assess the MG Road office and prepare a proposal.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.0!2d77.0700!3d28.4780!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d3b0b0b0b1%3A0x1234567897!2sMG+Road%2C+Gurugram!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -792,6 +1065,37 @@ export const gurgaonCity: CityData = {
       },
       description:
         "Looking for coworking space in Udyog Vihar or a private office in Udyog Vihar, Gurgaon? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Find a shared office space in Udyog Vihar with flexible team seating, meeting facilities and workplace support. Explore our Phase 4 centre for growing businesses.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/clarksons-dark.png", alt: "Clarksons logo", height: 21 },
+        { src: "/images/micro-market/logos/sage-dark.png", alt: "Sage logo", height: 30 },
+        { src: "/images/micro-market/logos/invisalign-dark.png", alt: "Invisalign logo", height: 25 },
+        { src: "/images/micro-market/logos/swish-dark.png", alt: "Swish logo", height: 23 },
+        { src: "/images/micro-market/logos/bizmetric-dark.png", alt: "Bizmetric logo", height: 45 },
+        { src: "/images/micro-market/logos/bluepond-dark.png", alt: "Bluepond.ai logo", height: 25 },
+      ],
+      clientsHeading: "Enterprises in Gurgaon",
+      clientsSubheading: "Discover the businesses that work from Gurgaon.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What options are available for coworking space in Udyog Vihar?", a: "Onward Workspaces operates a coworking centre with 900+ seats in Phase 4. Businesses can discuss team seating, private office needs and meeting room access based on current availability." },
+          { q: "Can I visit a shared office space in Udyog Vihar before booking?", a: "Yes. Schedule a site visit to assess the available seating, privacy, meeting facilities and parking arrangements. Our team can help you compare suitable configurations." },
+        ] },
+        { category: "Office Space for Businesses", items: [
+          { q: "Can I find private office space for rent in Udyog Vihar Gurgaon?", a: "Share your team size, privacy preferences and desired move-in date. Our team can discuss available private office and team seating options and confirm the applicable commercial terms." },
+          { q: "Is Udyog Vihar Phase 4 suitable for enterprise teams?", a: "The centre has a published capacity of 900+ seats and provides facilities for team collaboration and everyday operations. Discuss your headcount and available seating allocation with our team." },
+          { q: "What amenities are included at the Udyog Vihar coworking centre?", a: "Published facilities include meeting rooms, power backup, parking, high-speed internet, café access and IT assistance. Ask for the confirmed inclusions and access conditions for your plan." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Where is the Udyog Vihar coworking centre located?", a: "The centre is at Plot No. 27-28, Udyog Vihar Phase IV, Sector 18, Gurgaon. The property is listed near Sector 18 and DLF Phase IV. Request travel directions before your visit." },
+          { q: "How much does office space for rent in Udyog Vihar Gurgaon cost?", a: "Coworking starts from ₹9,500 per seat. Final charges depend on seating, agreement duration, services and availability. Request an itemised quote with billing frequency and applicable taxes." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space for Rent in Udyog Vihar Gurgaon",
+      centresSubheading: "Explore our 900+ seat coworking centre in Udyog Vihar Phase 4, with meeting rooms and parking. Pricing starts from ₹9,500 per seat.",
+      ctaHeading: "Visit Our Udyog Vihar Centre",
+      ctaDescription: "Share your office requirements and team size. Our team will arrange a visit to the Udyog Vihar centre and help you assess workspace options.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.0!2d77.0800!3d28.4950!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d3b0b0b0b1%3A0x1234567898!2sUdyog+Vihar%2C+Gurugram!5e0!3m2!1sen!2sin!4v1",
     },
     {
@@ -849,6 +1153,37 @@ export const gurgaonCity: CityData = {
       },
       description:
         "Looking for coworking space in Sohna Road or a private office in Sohna Road, Gurgaon? Onward Workspaces helps growing teams assess practical workspace options in this business district. Review how many seats you need, the level of privacy you prefer and the facilities required for your day-to-day operations, then request a location-specific proposal.",
+      lede: "Explore coworking space in Sohna Road Gurgaon at Capital Business Park. Find a workspace for growing businesses and corporate teams with flexible seating and shared facilities.",
+      clientLogos: [
+        { src: "/images/micro-market/logos/clarksons-dark.png", alt: "Clarksons logo", height: 21 },
+        { src: "/images/micro-market/logos/sage-dark.png", alt: "Sage logo", height: 30 },
+        { src: "/images/micro-market/logos/invisalign-dark.png", alt: "Invisalign logo", height: 25 },
+        { src: "/images/micro-market/logos/swish-dark.png", alt: "Swish logo", height: 23 },
+        { src: "/images/micro-market/logos/bizmetric-dark.png", alt: "Bizmetric logo", height: 45 },
+        { src: "/images/micro-market/logos/bluepond-dark.png", alt: "Bluepond.ai logo", height: 25 },
+      ],
+      clientsHeading: "Enterprises in Gurgaon",
+      clientsSubheading: "Meet the businesses that have chosen Gurgaon for their workplace.",
+      groupedFaqs: [
+        { category: "Coworking", items: [
+          { q: "What office space on Sohna Road does Onward offer?", a: "Onward Workspaces operates a coworking centre at Capital Business Park with 700+ seats. Discuss available team seating, private workspace requirements and shared facilities." },
+          { q: "Can I visit the coworking space in Sohna Road Gurgaon before booking?", a: "Yes. Request a site visit to Capital Business Park to assess workplace layout, meeting facilities, access and parking before making your decision." },
+        ] },
+        { category: "Office Space for Businesses", items: [
+          { q: "Can I find private office space for rent on Sohna Road Gurgaon?", a: "Share your headcount, privacy preferences and preferred move-in date. Our team can review available private office and team seating configurations and provide a tailored proposal." },
+          { q: "Is the Sohna Road centre suitable for growing corporate teams?", a: "The centre has a published capacity of 700+ seats, offering a setting worth considering for growing teams. Confirm seat allocation and future expansion possibilities with our team." },
+          { q: "What facilities are available at the Sohna Road workspace?", a: "The listed facilities include power backup, meeting rooms, internet access, parking, pantry and café areas, IT support and housekeeping. Confirm the exact inclusions for your preferred plan." },
+        ] },
+        { category: "Location and Pricing", items: [
+          { q: "Where is the Sohna Road coworking centre located?", a: "The centre is at Capital Business Park, Badshahpur, Sohna Road, Sector 48, Gurgaon. Our team can share the building entrance and directions before your site visit." },
+          { q: "How much does office space for rent on Sohna Road Gurgaon cost?", a: "Coworking starts from ₹9,500 per seat. Final rates depend on team size, seating configuration, service inclusions and agreement terms. Request a written quote confirming taxes and billing period." },
+        ] },
+      ],
+      amenities: ["High-speed Wi-Fi", "Meeting Rooms", "Pantry and Café", "Power Backup", "IT and Housekeeping Support"],
+      centresHeading: "Office Space for Rent on Sohna Road Gurgaon",
+      centresSubheading: "Explore our 700+ seat coworking centre at Capital Business Park, Sector 48. Pricing starts from ₹9,500 per seat.",
+      ctaHeading: "Visit Our Sohna Road Centre",
+      ctaDescription: "Share your requirements and preferred move-in timeline. Our team will arrange a tour of Capital Business Park and discuss suitable office options.",
       mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.0!2d77.0400!3d28.4200!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d3b0b0b0b1%3A0x1234567899!2sSohna+Road%2C+Gurugram!5e0!3m2!1sen!2sin!4v1",
     },
   ],

@@ -5,29 +5,30 @@ import { usePathname, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import Script from "next/script";
 
-function validateFields(fields: { name: string; email: string; phone: string; teamSize: string }) {
+function validateFields(fields: { name: string; phone: string }) {
   const errs: Record<string, string> = {};
-  const { name, email, phone, teamSize } = fields;
+  const { name, phone } = fields;
 
   if (!name.trim() || name.trim().length < 2) errs.name = "Enter a valid name";
   else if (/\d/.test(name)) errs.name = "Name should not contain numbers";
   else if (name.trim().length > 100) errs.name = "Name is too long";
 
-  if (!email.trim()) errs.email = "Email is required";
-  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) errs.email = "Enter a valid email";
-  else if (/\.(test|example|invalid)$/i.test(email.trim())) errs.email = "Enter a real email address";
-
   const digits = phone.replace(/\D/g, "");
   if (!digits) errs.phone = "Phone number is required";
   else if (digits.length < 10 || digits.length > 15) errs.phone = "Enter a valid phone number";
 
-  if (!teamSize.trim()) errs.teamSize = "Team size is required";
-  else if (teamSize.trim().length > 50) errs.teamSize = "Invalid team size";
-
   return errs;
 }
 
-export default function HeroForm() {
+export default function HeroForm({
+  heading = "Find Your Ideal Workspace",
+  subtitle,
+  cta = "Request Callback",
+}: {
+  heading?: string;
+  subtitle?: string;
+  cta?: string;
+}) {
   const pathname = usePathname();
   const router = useRouter();
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
@@ -59,9 +60,7 @@ export default function HeroForm() {
 
     const fields = {
       name: String(fd.get("name") || ""),
-      email: String(fd.get("email") || ""),
       phone: String(fd.get("phone") || ""),
-      teamSize: String(fd.get("teamSize") || ""),
     };
 
     const fieldErrors = validateFields(fields);
@@ -79,6 +78,9 @@ export default function HeroForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...fields,
+          email: "",
+          teamSize: String(fd.get("team") || ""),
+          interest: String(fd.get("interest") || ""),
           heardFrom: "",
           requirements: "",
           pathname,
@@ -104,11 +106,10 @@ export default function HeroForm() {
     }
   };
 
-  const inputBase =
-    "w-full bg-white/10 backdrop-blur-sm border rounded-lg px-3 py-2.5 text-white placeholder:text-white/50 focus:outline-none focus:border-[#b44512] focus:bg-white/15 transition-all text-sm";
-
   const inputClass = (field: string) =>
-    `${inputBase} ${errors[field] ? "border-red-400" : "border-white/20"}`;
+    `w-full min-h-[44px] px-3 py-2.5 border-[1.5px] rounded-[10px] text-[15px] bg-white text-[#111] focus:outline-none focus:border-[#F2561D] transition-colors ${
+      errors[field] ? "border-red-400" : "border-[#E4E2DC] hover:border-[#bdbab2]"
+    }`;
 
   return (
     <>
@@ -124,72 +125,64 @@ export default function HeroForm() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
-            className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 text-center"
+            className="bg-white rounded-[20px] p-6 text-center shadow-[0_20px_50px_#0006]"
           >
-            <div className="w-12 h-12 mx-auto rounded-full bg-[#b44512]/20 text-[#b44512] flex items-center justify-center text-2xl font-bold mb-3">
+            <div className="w-12 h-12 mx-auto rounded-full bg-[#F2561D]/10 text-[#F2561D] flex items-center justify-center text-2xl font-bold mb-3">
               ✓
             </div>
-            <h2 className="text-lg font-bold text-white">Request Received!</h2>
-            <p className="text-white/70 text-sm mt-1">
+            <h2 className="text-lg font-bold text-[#111]">Request Received!</h2>
+            <p className="text-[#6c6a64] text-sm mt-1">
               Our team will contact you shortly.
             </p>
             <button
               type="button"
               onClick={() => setStatus("idle")}
-              className="mt-3 px-4 py-1.5 rounded-full text-xs font-semibold bg-[#b44512] text-white hover:bg-[#a84114] transition-colors"
+              className="mt-3 px-4 py-1.5 rounded-full text-xs font-semibold bg-[#F2561D] text-white hover:bg-[#D4430E] transition-colors cursor-pointer"
             >
               Submit Another
             </button>
           </motion.div>
         ) : (
-          <motion.form
+          <motion.div
             key="form"
             initial={false}
             exit={{ opacity: 0 }}
-            onSubmit={handleSubmit}
-            className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 sm:p-6 space-y-3"
+            className="bg-white rounded-[20px] p-6 flex flex-col gap-3.5 shadow-[0_20px_50px_#0006]"
+            id="enquire"
           >
-            <h2 className="text-white font-bold text-base mb-1">Book a Site Visit</h2>
-
-            {/* Honeypot */}
-            <div className="absolute -left-[9999px]" aria-hidden="true">
-              <input type="text" name="company_url" tabIndex={-1} autoComplete="off" />
-            </div>
-
             <div>
-              <input
-                type="text"
-                name="name"
-                required
-                placeholder="Full Name *"
-                aria-label="Full Name"
-                className={inputClass("name")}
-                onChange={() => errors.name && setErrors((p) => { const { name: _, ...rest } = p; return rest; })}
-              />
-              {errors.name && <p className="text-red-300 text-xs mt-1">{errors.name}</p>}
+              <h2 className="text-[22px] font-bold text-[#111] tracking-[-0.02em]">{heading}</h2>
+              {subtitle && <p className="text-sm text-[#6c6a64] mt-1">{subtitle}</p>}
             </div>
 
-            <div>
-              <input
-                type="email"
-                name="email"
-                required
-                placeholder="Work Email *"
-                aria-label="Work Email"
-                className={inputClass("email")}
-                onChange={() => errors.email && setErrors((p) => { const { email: _, ...rest } = p; return rest; })}
-              />
-              {errors.email && <p className="text-red-300 text-xs mt-1">{errors.email}</p>}
-            </div>
+            <form onSubmit={handleSubmit} className="flex flex-col gap-2.5" noValidate>
+              {/* Honeypot */}
+              <div className="absolute -left-[9999px]" aria-hidden="true">
+                <input type="text" name="company_url" tabIndex={-1} autoComplete="off" />
+              </div>
 
-            <div className="grid grid-cols-2 gap-3">
-              <div>
+              <div className="flex flex-col gap-1">
+                <label htmlFor="h-name" className="text-[13px] font-semibold text-[#111]">Name</label>
                 <input
+                  id="h-name"
+                  type="text"
+                  name="name"
+                  autoComplete="name"
+                  required
+                  className={inputClass("name")}
+                  onChange={() => errors.name && setErrors((p) => { const { name: _, ...rest } = p; return rest; })}
+                />
+                {errors.name && <p className="text-red-500 text-xs">{errors.name}</p>}
+              </div>
+
+              <div className="flex flex-col gap-1">
+                <label htmlFor="h-phone" className="text-[13px] font-semibold text-[#111]">Mobile number</label>
+                <input
+                  id="h-phone"
                   type="tel"
                   name="phone"
+                  autoComplete="tel"
                   required
-                  placeholder="Phone *"
-                  aria-label="Phone"
                   inputMode="numeric"
                   className={inputClass("phone")}
                   onKeyDown={(e) => {
@@ -206,38 +199,59 @@ export default function HeroForm() {
                     if (errors.phone) setErrors((p) => { const { phone: _, ...rest } = p; return rest; });
                   }}
                 />
-                {errors.phone && <p className="text-red-300 text-xs mt-1">{errors.phone}</p>}
+                {errors.phone && <p className="text-red-500 text-xs">{errors.phone}</p>}
               </div>
-              <div>
-                <input
-                  type="text"
-                  name="teamSize"
-                  required
-                  placeholder="Team Size *"
-                  aria-label="Team Size"
-                  className={inputClass("teamSize")}
-                  onChange={() => errors.teamSize && setErrors((p) => { const { teamSize: _, ...rest } = p; return rest; })}
-                />
-                {errors.teamSize && <p className="text-red-300 text-xs mt-1">{errors.teamSize}</p>}
+
+              <div className="grid grid-cols-2 gap-2.5">
+                <div className="flex flex-col gap-1">
+                  <label htmlFor="h-int" className="text-[13px] font-semibold text-[#111]">I am looking for</label>
+                  <select
+                    id="h-int"
+                    name="interest"
+                    className="w-full min-h-[44px] px-3 py-2.5 border-[1.5px] border-[#E4E2DC] rounded-[10px] text-[15px] bg-white text-[#111] hover:border-[#bdbab2] focus:outline-none focus:border-[#F2561D] transition-colors appearance-none cursor-pointer"
+                  >
+                    <option>Not sure yet</option>
+                    <option>Coworking</option>
+                    <option>Custom-Built</option>
+                  </select>
+                </div>
+                <div className="flex flex-col gap-1">
+                  <label htmlFor="h-team" className="text-[13px] font-semibold text-[#111]">Team size</label>
+                  <select
+                    id="h-team"
+                    name="team"
+                    className="w-full min-h-[44px] px-3 py-2.5 border-[1.5px] border-[#E4E2DC] rounded-[10px] text-[15px] bg-white text-[#111] hover:border-[#bdbab2] focus:outline-none focus:border-[#F2561D] transition-colors appearance-none cursor-pointer"
+                  >
+                    <option>1 to 5</option>
+                    <option>6 to 20</option>
+                    <option>21 to 50</option>
+                    <option>51 to 130</option>
+                    <option>130+</option>
+                  </select>
+                </div>
               </div>
-            </div>
 
-            <div ref={turnstileRef} />
+              <div ref={turnstileRef} />
 
-            {(status === "error" || errors._form) && (
-              <p className="text-red-300 text-xs text-center">
-                {errors._form || "Something went wrong. Please try again."}
-              </p>
-            )}
+              {(status === "error" || errors._form) && (
+                <p className="text-red-500 text-[13px] text-center min-h-[18px]">
+                  {errors._form || "Something went wrong. Please try again."}
+                </p>
+              )}
 
-            <button
-              type="submit"
-              disabled={status === "submitting"}
-              className="w-full bg-gradient-to-r from-[#b44512] to-[#d4622b] text-white py-2.5 rounded-lg font-bold text-sm hover:shadow-lg transition-all disabled:opacity-70 cursor-pointer"
-            >
-              {status === "submitting" ? "Processing..." : "Schedule a Visit →"}
-            </button>
-          </motion.form>
+              <button
+                type="submit"
+                disabled={status === "submitting"}
+                className="w-full min-h-[48px] mt-0.5 rounded-full text-base font-semibold bg-[#F2561D] border-[1.5px] border-[#F2561D] text-white hover:bg-[#D4430E] hover:border-[#D4430E] transition-colors disabled:opacity-70 cursor-pointer"
+              >
+                {status === "submitting" ? "Processing..." : cta}
+              </button>
+            </form>
+
+            <p className="text-[13.5px] text-[#6c6a64] text-center">
+              Or call <a href="tel:9910668152" className="font-bold text-[#111]">99106 68152</a> or <a href="tel:9217304534" className="font-bold text-[#111]">92173 04534</a>
+            </p>
+          </motion.div>
         )}
       </AnimatePresence>
     </>

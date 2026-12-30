@@ -2,23 +2,38 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import Reveal from "@/components/Reveal";
-import ContactSection from "@/components/ContactSection";
+import GroupedFaqSection from "@/components/GroupedFaqSection";
 import FaqSection from "@/components/FaqSection";
+import ClientLogosPanel from "@/components/ClientLogosPanel";
 import HeroForm from "@/components/HeroForm";
 import AreaWorkspacesSelector from "@/components/AreaWorkspacesSelector";
+import AreaSubNav from "@/components/AreaSubNav";
 import type { CityData, AreaDetail } from "@/data/locations";
 import { getSeo } from "@/data/seo";
+import { areaJsonLd } from "@/data/areaJsonLd";
 
 export default function AreaDetailView({ city, area }: { city: CityData; area: AreaDetail }) {
-  const h1 = getSeo(`${city.basePath}/${area.slug}`)?.h1 ?? area.h1;
+  const seo = getSeo(`${city.basePath}/${area.slug}`);
+  const h1 = seo?.h1 ?? area.h1;
+  const lede = area.lede ?? area.description;
+
+  const hasClients = (area.clientLogos && area.clientLogos.length > 0) || (area.clients && area.clients.length > 0);
+  const hasGroupedFaqs = area.groupedFaqs && area.groupedFaqs.length > 0;
+  const jsonLd = areaJsonLd[`${city.basePath}/${area.slug}`];
+
   return (
     <>
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       <Header alwaysSolid />
 
-      <main className="bg-[#faf8f5] min-h-screen text-[#1a1a2e] pt-20">
-        {/* ━━━ 1. HERO BANNER ━━━ */}
-        <section className="relative min-h-[400px] sm:min-h-[460px] lg:min-h-[540px] flex items-center py-14 sm:py-18 lg:py-22 overflow-hidden">
+      <main className="bg-white min-h-screen text-[#111]">
+        {/* Hero */}
+        <section className="relative text-white overflow-hidden isolate">
           <Image
             src={area.heroBanner || area.img}
             alt={`Onward Workspaces ${area.name}`}
@@ -26,130 +41,130 @@ export default function AreaDetailView({ city, area }: { city: CityData; area: A
             priority
             fetchPriority="high"
             sizes="(max-width: 640px) 480px, (max-width: 1200px) 100vw, 1920px"
-            className="object-cover object-[center_30%]"
+            className="object-cover object-center -z-20"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/35" />
+          <div className="absolute inset-0 -z-10" style={{ background: "linear-gradient(90deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.64) 50%,rgba(10,10,10,.3) 100%)" }} />
 
-          <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
-            <div className="grid lg:grid-cols-[1fr_380px] gap-8 lg:gap-12 items-center">
-              <div>
-                <nav aria-label="Breadcrumb" className="mb-3">
-                  <ol className="flex items-center gap-2 text-[11px] sm:text-xs text-white/70 font-medium uppercase tracking-wider">
-                    <li><Link href="/" prefetch={false} className="hover:text-white transition-colors">Home</Link></li>
-                    <li>/</li>
-                    <li><Link href="/locations" prefetch={false} className="hover:text-white transition-colors">Locations</Link></li>
-                    <li>/</li>
-                    <li><Link href={city.basePath} prefetch={false} className="hover:text-white transition-colors">{city.name}</Link></li>
-                    <li>/</li>
-                    <li className="text-white font-semibold">{area.name}</li>
-                  </ol>
-                </nav>
+          <div className="max-w-[1240px] mx-auto px-6 grid lg:grid-cols-[minmax(0,1fr)_380px] gap-7 lg:gap-12 items-center pt-7 pb-10 lg:pt-7 lg:pb-14 min-h-0 lg:min-h-[600px]">
+            <nav aria-label="Breadcrumb" className="lg:col-span-2 self-start text-sm text-white/70">
+              <ol className="flex flex-wrap gap-1.5 list-none m-0 p-0">
+                <li><Link href="/" prefetch={false} className="hover:text-white hover:underline">Home</Link></li>
+                <li className="opacity-60 before:content-['/'] before:mr-1.5" />
+                <li><Link href={city.basePath} prefetch={false} className="hover:text-white hover:underline">{city.name}</Link></li>
+                <li className="opacity-60 before:content-['/'] before:mr-1.5" />
+                <li aria-current="page">{area.name}</li>
+              </ol>
+            </nav>
 
-                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                  {h1 ? (
-                    <span className="text-white">{h1}</span>
-                  ) : (
-                    <>
-                      <span className="text-white">Onward in</span>{" "}
-                      <span className="text-[#b44512]">{area.name}</span>
-                    </>
-                  )}
-                </h1>
-                <p className="mt-3 text-xs sm:text-sm lg:text-base text-white/90 max-w-2xl leading-relaxed font-normal">
-                  {area.description}
-                </p>
+            <div>
+              <h1 className="text-[clamp(30px,3.7vw,50px)] font-bold tracking-[-0.035em] leading-[1.03] text-white mt-2.5 mb-[18px]" style={{ textWrap: "balance" as never }}>
+                {h1 || (
+                  <>Coworking Space in <span className="text-[#F2561D]">{area.name}</span></>
+                )}
+              </h1>
+              <p className="text-[19px] text-white/85 max-w-[54ch]">
+                {lede}
+              </p>
+              <div className="mt-[26px] flex flex-wrap gap-3">
+                <a href="#centres" className="inline-flex items-center justify-center gap-2 min-h-[50px] px-[26px] rounded-full text-base font-semibold bg-[#F2561D] text-white border-[1.5px] border-[#F2561D] hover:bg-[#D4430E] hover:border-[#D4430E] transition-colors">
+                  Explore Centres
+                </a>
               </div>
+            </div>
 
-              <div>
-                <HeroForm />
-              </div>
+            <div>
+              <HeroForm
+                heading={area.slug === "janakpuri" ? "Book a Site Visit" : "Find Your Ideal Workspace"}
+                subtitle="Share your requirements. Our team will get in touch."
+                cta={area.slug === "janakpuri" ? "Schedule a Visit" : "Request Callback"}
+              />
             </div>
           </div>
         </section>
 
-        {/* ━━━ 2. WORKSPACE SELECTOR (FILTER PILLS + SLIDER) ━━━ */}
-        <AreaWorkspacesSelector area={area} cityBasePath={city.basePath} />
+        {/* Sticky sub-nav */}
+        <AreaSubNav hasClients={!!hasClients} />
 
-        {/* ━━━ 3. CLIENTS AT THIS CENTRE ━━━ */}
-        {area.clients && area.clients.length > 0 && (
-          <section className="py-12 bg-white border-b border-gray-200/80">
-            <div className="max-w-7xl mx-auto px-6 lg:px-8">
-              <Reveal>
-                <span className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-[#b44512]">
-                  Community &amp; Clients
-                </span>
-                <h2 className="mt-1 mb-8 text-xl sm:text-3xl font-bold text-[#1a1a2e] tracking-tight">
-                  Trusted by Teams at {area.name}
-                </h2>
-              </Reveal>
+        {/* Centres */}
+        <div id="centres">
+          <AreaWorkspacesSelector area={area} cityBasePath={city.basePath} />
+        </div>
 
-              <div className="flex flex-wrap items-center gap-4 sm:gap-6">
-                {area.clients.map((logoSrc, idx) => (
-                  <Reveal key={`${logoSrc}-${idx}`} delay={idx * 0.05}>
-                    <div className="px-6 py-4 rounded-2xl bg-[#faf8f5] border border-gray-200/80 flex items-center justify-center h-20 min-w-[140px] hover:border-[#b44512] transition-colors">
-                      <Image
-                        src={logoSrc}
-                        alt={`${area.name} client ${idx + 1}`}
-                        width={120}
-                        height={40}
-                        loading="lazy"
-                        className="max-h-10 w-auto object-contain"
-                      />
-                    </div>
-                  </Reveal>
-                ))}
-              </div>
+        {/* Client logos - dark panel */}
+        {area.clientLogos && area.clientLogos.length > 0 ? (
+          <ClientLogosPanel
+            logos={area.clientLogos}
+            heading={area.clientsHeading}
+            subheading={area.clientsSubheading}
+            areaName={area.name}
+          />
+        ) : null}
+
+        {/* Reviews placeholder */}
+        <section className="py-9 sm:py-10" id="reviews">
+          <div className="max-w-[1240px] mx-auto px-6">
+            <div className="flex flex-col gap-1 mb-4">
+              <span className="text-[13px] font-bold tracking-[0.08em] uppercase text-[#F2561D]">
+                Client Reviews
+              </span>
+              <h2 className="text-[clamp(26px,3vw,36px)] font-bold text-[#111] tracking-tight leading-[1.08]">
+                What Our Clients Say
+              </h2>
             </div>
-          </section>
-        )}
-
-
-
-        {/* ━━━ 4. GALLERY ━━━ */}
-        {area.gallery && area.gallery.length > 0 && (
-          <section className="py-14 lg:py-18 bg-[#faf8f5] border-b border-gray-200/80">
-            <div className="max-w-7xl mx-auto px-6 lg:px-8">
-              <Reveal>
-                <span className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-[#b44512]">Gallery</span>
-                <h2 className="mt-1 mb-8 text-2xl sm:text-4xl font-black text-[#1a1a2e] tracking-tight">
-                  Inside {area.name}
-                </h2>
-              </Reveal>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
-                {area.gallery.map((src, i) => (
-                  <Reveal key={`${src}-${i}`} delay={i * 0.05}>
-                    <div className="relative aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden bg-gray-100">
-                      <Image
-                        src={src}
-                        alt={`${area.name} gallery ${i + 1}`}
-                        fill
-                        loading="lazy"
-                        sizes="(max-width: 640px) 50vw, 33vw"
-                        className="object-cover hover:scale-105 transition-transform duration-700 ease-out"
-                      />
-                    </div>
-                  </Reveal>
-                ))}
-              </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
+              {[1, 2, 3].map((i) => (
+                <figure key={i} className="border-[1.5px] border-dashed border-[#bdbab2] rounded-[18px] p-[22px] bg-white flex flex-col gap-4 m-0">
+                  <blockquote className="text-[17px] leading-[1.5] text-[#3d3d3a] m-0">
+                    [ADD: member review, one or two sentences]
+                  </blockquote>
+                  <figcaption className="flex flex-col text-sm">
+                    <b>[Name]</b>
+                    <span className="text-[#6c6a64]">[Role, Company]</span>
+                  </figcaption>
+                </figure>
+              ))}
             </div>
-          </section>
-        )}
+          </div>
+        </section>
 
-        {/* ━━━ 5. CONTACT FORM ━━━ */}
-        <ContactSection
-          bgImage={area.img}
-          hideDirectContacts
-          simpleForm
-          {...(area.contactBody
-            ? {
-                title: "Book a Workspace Tour or Request Pricing",
-                highlight: "Request Pricing",
-                description: area.contactBody,
-              }
-            : {})}
-        />
+        {/* FAQs */}
+        {hasGroupedFaqs ? (
+          <div id="faq">
+            <GroupedFaqSection groups={area.groupedFaqs!} />
+          </div>
+        ) : area.faqs ? (
+          <div id="faq">
+            <FaqSection faqs={area.faqs} />
+          </div>
+        ) : null}
 
-        {area.faqs && <FaqSection faqs={area.faqs} />}
+        {/* CTA banner */}
+        <section className="bg-[#111] text-white">
+          <div className="max-w-[1240px] mx-auto px-6 py-14 flex flex-wrap gap-6 items-center justify-between">
+            <div className="flex-1 min-w-[280px] lg:min-w-[440px] flex flex-col gap-2">
+              <h2 className="text-[clamp(30px,4vw,44px)] font-bold text-white tracking-tight leading-[1.08]">
+                {area.ctaHeading ?? `Visit Our ${area.name} Centres`}
+              </h2>
+              <p className="text-lg text-white/70">
+                {area.ctaDescription ?? "Share your team size and workspace requirements. Our team will help you shortlist the right office and arrange a site visit."}
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="#enquire"
+                className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full text-base font-semibold bg-[#F2561D] text-white border-[1.5px] border-[#F2561D] hover:bg-[#D4430E] hover:border-[#D4430E] transition-colors"
+              >
+                Connect with Us
+              </a>
+              <a
+                href="https://wa.me/919910668152"
+                className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full text-base font-semibold text-white border-[1.5px] border-white hover:bg-white hover:text-[#111] transition-colors"
+              >
+                WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       <Footer />
