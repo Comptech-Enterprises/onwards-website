@@ -233,7 +233,10 @@ const sections: LegalSection[] = [
       <>
           <p>
             For questions, requests or complaints about this policy or your personal
-            information, please contact:
+            information, please contact:{" "}
+            <a href="mailto:info@onwardworkspaces.com" className="text-[#E8632B] hover:underline">
+              info@onwardworkspaces.com
+            </a>
           </p>
       </>
     ),
