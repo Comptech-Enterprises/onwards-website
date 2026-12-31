@@ -57,7 +57,7 @@ export default function AreaDetailView({ city, area }: { city: CityData; area: A
             </nav>
 
             <div>
-              <h1 className="text-[clamp(30px,3.7vw,50px)] font-bold tracking-[-0.035em] leading-[1.03] text-white mt-2.5 mb-[18px]" style={{ textWrap: "balance" as never }}>
+              <h1 className="text-[clamp(34px,4.4vw,60px)] font-bold tracking-[-0.035em] leading-[1.02] text-white mt-2.5 mb-[18px]" style={{ textWrap: "balance" as never }}>
                 {h1 || (
                   <>Coworking Space in <span className="text-[#F2561D]">{area.name}</span></>
                 )}

@@ -24,7 +24,7 @@
 @media(max-width:680px){.cp .card .pts{display:none}.cp .c-img,.cp .card.wide .c-img{aspect-ratio:16/6}.cp .c-b{padding:12px 14px 14px;gap:8px}.cp .card h3{font-size:21px}.cp .cards{gap:14px}.cp .sec{padding:36px 0}.cp .sub-nav a{min-height:44px;display:inline-flex;align-items:center}.cp .crumb a{display:inline-block;padding:8px 0}.cp .sol-img{aspect-ratio:16/8}.cp .map-all,.cp .mapfs{min-height:40px}.cp .hero .wrap>div:nth-child(2) h1{margin-top:12px}.cp .trust{margin-top:16px}}
 @media(max-width:380px){.cp .trust-r{gap:8px 12px}.cp .trust-r li:nth-child(n) img{transform:scale(.88);transform-origin:left center}}
 .cp .hero{position:relative;color:#fff;background:#1a1a1a ;isolation:isolate}
-.cp .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,0) 60%,rgba(10,10,10,.25) 100%),linear-gradient(90deg,rgba(10,10,10,.52) 0%,rgba(10,10,10,.32) 48%,rgba(10,10,10,.08) 100%)}
+.cp .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,0) 40%,rgba(10,10,10,.45) 100%),linear-gradient(90deg,rgba(10,10,10,.62) 0%,rgba(10,10,10,.45) 48%,rgba(10,10,10,.18) 100%)}
 .cp .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px 48px;align-items:start;padding-top:22px;padding-bottom:32px;min-height:0}
 .cp .crumb{grid-column:1/-1;align-self:start;font-size:14px;color:#ffffffbb}
 .cp .crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 6px}
@@ -58,15 +58,15 @@
 .cp .msg{font-size:13px;color:var(--muted);min-height:18px}
 .cp .hform .alt{font-size:13.5px;color:var(--muted);text-align:center}
 .cp .hform .alt a{font-weight:700;color:var(--ink)}
-.cp .hform{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(20,18,16,.52));-webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15);border:1px solid #ffffff3d;color:#fff;box-shadow:0 24px 60px #0007}
-.cp .hform h2{color:#fff}
-.cp .hform .sub{color:#ffffffc4}
-.cp .hform .fld label{color:#ffffffe6}
-.cp .hform .fld input,.cp .hform .fld select{background-color:#ffffff1f;border-color:#ffffff40;color:#fff}
-.cp .hform .fld input:hover,.cp .hform .fld select:hover{border-color:#ffffff80}
-.cp .hform .fld input:focus,.cp .hform .fld select:focus{background-color:#ffffff2e;border-color:#fff}
+.cp .hform{background:#fff;border:1px solid #E4E2DC;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.12);border-radius:20px}
+.cp .hform h2{color:var(--ink)}
+.cp .hform .sub{color:var(--muted)}
+.cp .hform .fld label{color:var(--body)}
+.cp .hform .fld input,.cp .hform .fld select{background-color:#fff;border-color:#E4E2DC;color:var(--ink)}
+.cp .hform .fld input:hover,.cp .hform .fld select:hover{border-color:#bdbab2}
+.cp .hform .fld input:focus,.cp .hform .fld select:focus{background-color:#fff;border-color:var(--acc)}
 .cp .hform .fld select option{color:#111;background:#fff}
-.cp .hform .alt{color:#ffffffb3}
+.cp .hform .alt{color:var(--muted)}
 .cp .hform .alt a{color:#fff}
 .cp .hform .msg{color:#fff}
 .cp .hero .wrap>div:nth-child(2){align-self:stretch;display:flex;flex-direction:column}

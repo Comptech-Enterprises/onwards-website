@@ -106,9 +106,13 @@ export default function AreaWorkspacesSelector({ area, cityBasePath }: { area: A
   );
 
   const filteredWorkspaces = useMemo(() => {
-    if (activeFilter === "managed") return allWorkspaces.filter((w) => w.category === "managed");
-    if (activeFilter === "coworking") return allWorkspaces.filter((w) => w.category === "coworking");
-    return allWorkspaces;
+    const sorted = [...allWorkspaces].sort((a, b) => {
+      if (a.category === b.category) return 0;
+      return a.category === "coworking" ? -1 : 1;
+    });
+    if (activeFilter === "managed") return sorted.filter((w) => w.category === "managed");
+    if (activeFilter === "coworking") return sorted.filter((w) => w.category === "coworking");
+    return sorted;
   }, [allWorkspaces, activeFilter]);
 
   const filterBtn = (filter: "all" | "managed" | "coworking", label: string) => (

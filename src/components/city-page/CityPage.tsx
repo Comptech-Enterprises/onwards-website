@@ -13,13 +13,15 @@ import "./cityPage.css";
 const PHONE_HREF = "tel:9910668152";
 const PHONE_LABEL = "99106 68152";
 
-const LOGOS: Record<string, { src: string; w: number }> = {
-  Accenture: { src: "accenture", w: 331 },
-  Lenskart: { src: "lenskart", w: 622 },
-  "DP World": { src: "dp-world", w: 388 },
-  Thermax: { src: "thermax", w: 71 },
-  Nuvama: { src: "nuvama", w: 520 },
-  Sage: { src: "sage", w: 252 },
+const LOGOS: Record<string, { src: string; ext: string; w: number }> = {
+  Accenture: { src: "accenture", ext: "webp", w: 331 },
+  Lenskart: { src: "lenskart", ext: "png", w: 622 },
+  "DP World": { src: "dp-world", ext: "png", w: 388 },
+  Thermax: { src: "thermax", ext: "png", w: 71 },
+  Nuvama: { src: "nuvama", ext: "jpg", w: 520 },
+  PFC: { src: "pfc", ext: "jpg", w: 120 },
+  "Knight Frank": { src: "knight-frank", ext: "png", w: 300 },
+  Neo: { src: "neo", ext: "png", w: 120 },
 };
 
 export default function CityPage({ data }: { data: CityPageData }) {
@@ -68,7 +70,7 @@ export default function CityPage({ data }: { data: CityPageData }) {
                       <li key={name}>
                         {logo && (
                           <Image
-                            src={`/logos/city-hero/${logo.src}.png`}
+                            src={`/logos/city-hero/${logo.src}.${logo.ext}`}
                             alt={name}
                             width={logo.w}
                             height={88}
