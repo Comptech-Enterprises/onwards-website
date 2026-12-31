@@ -13,14 +13,7 @@ import "./cityPage.css";
 const PHONE_HREF = "tel:9910668152";
 const PHONE_LABEL = "99106 68152";
 
-const LOGOS: Record<string, { src: string; ext: string }> = {
-  Accenture: { src: "accenture", ext: "webp" },
-  Lenskart: { src: "lenskart", ext: "png" },
-  "DP World": { src: "dp-world", ext: "png" },
-  Thermax: { src: "thermax", ext: "png" },
-  Nuvama: { src: "nuvama", ext: "jpg" },
-  "Knight Frank": { src: "knight-frank", ext: "png" },
-};
+const LOGOS: string[] = ["accenture", "lenskart", "dp-world", "thermax", "nuvama", "knight-frank"];
 
 export default function CityPage({ data }: { data: CityPageData }) {
   const { h1, markets, solutions, tour, reviews, faq } = data;
@@ -62,23 +55,18 @@ export default function CityPage({ data }: { data: CityPageData }) {
               <div className="trust" aria-label="Trusted by leading companies">
                 <p className="trust-l">{data.trustLabel}</p>
                 <ul className="trust-r">
-                  {data.trustLogos.map((name) => {
-                    const logo = LOGOS[name];
-                    return (
-                      <li key={name}>
-                        {logo && (
-                          <Image
-                            src={`/logos/city-hero/${logo.src}.${logo.ext}`}
-                            alt={name}
-                            width={200}
-                            height={40}
-                            unoptimized
-                            className="trust-logo"
-                          />
-                        )}
-                      </li>
-                    );
-                  })}
+                  {LOGOS.map((slug) => (
+                    <li key={slug}>
+                      <Image
+                        src={`/logos/city-hero/${slug}.webp`}
+                        alt={slug.replace(/-/g, " ")}
+                        width={200}
+                        height={40}
+                        unoptimized
+                        className="trust-logo"
+                      />
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
