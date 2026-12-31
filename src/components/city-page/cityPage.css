@@ -73,12 +73,12 @@
 .cp .trust{margin-top:auto;padding-top:20px;border-top:1px solid #ffffff2e;max-width:none;display:flex;flex-direction:column;gap:16px}
 .cp .trust-l{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ffffffb3}
 .cp .trust-l b{color:#fff;font-weight:700}
-.cp .trust-r{list-style:none;margin:0;padding:0;display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:10px 14px}
-.cp .trust-r li{display:flex;align-items:center;height:30px;flex:0 1 auto;justify-content:center}
-.cp .trust-r img,.cp .trust-r .trust-logo{max-height:28px;max-width:80px;width:auto;height:auto;display:block;object-fit:contain;opacity:.92}
-@media(max-width:980px){.cp .hero::after{display:none}.cp .trust{margin:18px 0 0;gap:12px;padding-top:16px}.cp .trust-r{flex-wrap:nowrap;justify-content:flex-start;gap:8px 16px}.cp .trust-r li{height:28px}.cp .trust-r img,.cp .trust-r .trust-logo{max-height:28px;max-width:100px}}
+.cp .trust-r{list-style:none;margin:0;padding:0;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:14px 24px}
+.cp .trust-r li{display:flex;align-items:center;height:40px;flex:0 1 auto;justify-content:center}
+.cp .trust-r img,.cp .trust-r .trust-logo{max-height:36px;max-width:110px;width:auto;height:auto;display:block;object-fit:contain;opacity:.92}
+@media(max-width:980px){.cp .hero::after{display:none}.cp .trust{margin:18px 0 0;gap:12px;padding-top:16px}.cp .trust-r{gap:10px 20px}.cp .trust-r li{height:32px}.cp .trust-r img,.cp .trust-r .trust-logo{max-height:28px;max-width:90px}}
 @media(min-width:981px){.cp .hero .wrap{grid-template-columns:minmax(0,1fr) 460px;gap:20px 32px}}
-@media(min-width:1200px){.cp .hero .wrap{grid-template-columns:minmax(0,1fr) 540px;gap:20px 48px}}
+@media(min-width:1200px){.cp .hero .wrap{grid-template-columns:minmax(0,1fr) 540px;gap:20px 48px}.cp .trust-r{gap:14px 28px}.cp .trust-r li{height:44px}.cp .trust-r img,.cp .trust-r .trust-logo{max-height:40px;max-width:120px}}
 @media(min-width:981px){.cp .hero .hform .lead-form{display:grid;grid-template-columns:1fr 1fr;gap:12px 12px;align-items:end}.cp .hero .hform .row2{display:contents}.cp .hero .hform .lead-form .msg{grid-column:1/-1;margin:0}.cp .hero .hform .lead-form .msg:empty{display:none}.cp .hero .hform .lead-form .btn{margin-top:0}}
 .cp .dbr{display:none}
 @media(min-width:981px){.cp .dbr{display:inline}}
