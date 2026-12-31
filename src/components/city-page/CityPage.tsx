@@ -13,7 +13,7 @@ import "./cityPage.css";
 const PHONE_HREF = "tel:9910668152";
 const PHONE_LABEL = "99106 68152";
 
-const LOGOS: string[] = ["accenture", "dp-world", "thermax", "nuvama", "knight-frank"];
+const LOGOS: string[] = ["accenture", "dp-world", "thermax", "nuvama", "knight-frank", "neo"];
 
 export default function CityPage({ data }: { data: CityPageData }) {
   const { h1, markets, solutions, tour, reviews, faq } = data;
